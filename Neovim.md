@@ -21,7 +21,7 @@ While neovim is not a shell, it has many commands that may not have a key bindin
 
 ### Saving and quitting
 Neovim provides some safeguards to prevent you from quitting without saving.  If your Neovim session is prematurely terminated without saving, the latest version of your file should be saved in a swap file.  This file will automatically be opened the next time you edit the file, and you will be asked if you want to recover the file or edit anyway.  You should recover if the modification time of the swap file is newer than the original file, and you should delete the swap file if its modification time is older than the original file.  Some important keybindings for saving and quitting:
-# `:w` - save your changes.
+* `:w` - save your changes.
 * `:q` - quit vim.  You should instinctively use `:wq` in most cases to save your changes before quitting, but you may sometimes open a file without changing it, making `w` unnecessary. Even more rarely you may modify a file and not wish to save the changes.  In this case, you can use `:q!` - use this with caution!
 
 ### Movement
