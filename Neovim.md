@@ -16,8 +16,16 @@ Vim is a model editor, meaning that the same keys will have different effects de
 * Visual line mode (`V`) - this mode allows you select text line by line (useful for selecting lots of text quickly) - a limited set of movement keys can be used to movement cursor.
 * Terminal mode (same as Insert) - this mode is specific to neovim and only works in terminal buffers.  It is equivalent to Insert mode for text buffers, but you cannot edit text already printed above.
 
+### The neovim command prompt
+While neovim is not a shell, it has many commands that may not have a key binding assigned, or may be too complex to assign a binding.  To enter the command prompt, press `:` while in Normal mode.  Any shortcut you see here that begins with `:` means that you will be entering the command into the command prompt.
+
+### Saving and quitting
+Neovim provides some safeguards to prevent you from quitting without saving.  If your Neovim session is prematurely terminated without saving, the latest version of your file should be saved in a swap file.  This file will automatically be opened the next time you edit the file, and you will be asked if you want to recover the file or edit anyway.  You should recover if the modification time of the swap file is newer than the original file, and you should delete the swap file if its modification time is older than the original file.  Some important keybindings for saving and quitting:
+# `:w` - save your changes.
+* `:q` - quit vim.  You should instinctively use `:wq` in most cases to save your changes before quitting, but you may sometimes open a file without changing it, making `w` unnecessary. Even more rarely you may modify a file and not wish to save the changes.  In this case, you can use `:q!` - use this with caution!
+
 ### Movement
-Vim uses a set of keybindings for moving the cursor that are designed to maximize efficiency and minimize finger travel.  An important concept is that your fingers should return to the homekeys (IMAGE) after every movement.  This helps to explain the seeming arbitrary set of movement keys.
+Neovim uses a set of keybindings for moving the cursor that are designed to maximize efficiency and minimize finger travel.  An important concept is that your fingers should return to the homekeys (IMAGE) after every movement.  This helps to explain the seeming arbitrary set of movement keys.
 * `h`,`j`,`k`,`l` - These keys move left, down, up, and right, respectively.  They are also the home keys for the right hand!
 * `^`, `$` - Move to the beginning and end of a line, respectively.  Remember to use `I` or `A` instead if you want to enter Insert mode directly!
 * `Ctrl+f`,`Ctrl+b` - These keys move down and up one half page, respectively.  They are essentially equivalent to the Page Down and Page Up keys on full sized keyboards.
@@ -42,8 +50,13 @@ Vim provides a very sophisticated system for searching for and replacing text.  
 Vim uses a syntax similar to `sed` for replacements.  A simple replacement will take the form of `s/text/replacement/`.  Adding a `g` to the end will replace all instances of the search query within, and the search query can include regular expressions (LINK).  You can either select the text over which to do the replacement with Visual or Visual Line mode, or append a `%` to the beginning of the replacement to apply the replacement to the whole file (use this with caution!)
 
 ### Copy/cut and paste
-Vim use a series of buffers to store text for copying and cutting text.  This guide will only describe basic operations with the local buffer.  Important key bindings:
+Vim use a series of buffers to store text for copying and cutting text.  This guide will only describe basic operations with the local buffer - see the plugins section for more details on how to copy from the system buffer.  Important key bindings:
 * `y` - copy text selected by Visual or Visual Line mode
 * `yy` - copy the current line under the cursor while in Normal mode - this saves you from selecting with Visual or Visual Line mode if you only want to copy one line
-* Deleting text with `d`, `c`, or `x` as described in the deletion and replacement will automatically place it into the local buffer.
+* Deleting text with `d`, `c`, or `x` as described in the deletion and replacement will automatically place it into the local buffer, making these equivalent to the "cut" commands used in other text editors
 * `p`/`P` - paste the contents of the buffer after or before the cursor, respectively.
+
+### Splitting panes
+Panes are a useful way to split your neovim session, either to view a one large file in more than location simultaneously, or to view different files side by side.
+* `:sp`/`:vsp` (from Normal mode) - Split your screen horizontally and vertically, respectively.  Vertical is usually most useful on wide screen monitors.
+* `Ctrl`+`h`,`j`,`k`,`l` - Move the cursor between panes (see section on Panes below) in the same directions as `h`/`j`/`k`/`l` move the cursor in text.
