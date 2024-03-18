@@ -4,26 +4,52 @@ This configuration installs a large number of useful programs to provide a compl
 ### Archive managers
 Tools for compressing and decompressing files in various formats
 * atool - "universal" tool for working with files in many formats - does not implement any compression routines itself, so underlying tools must be installed
+* bison - classic parser
 * bzip2 - compress and decompress `.bz2` files
 * cpio
 * dtrx - "universal" tool for working with files in many formats - does not implement any compression routines itself, so underlying tools must be installed
 * go-archiver
 * gzip
+* happy - Parser written in and used by Haskell
 * lzip
 * lzop
+* ocdc
+* ouch
+* p7zip
+* pax
+* pbzip2
+* pigz
+* pixz
+* plzip
+* tar
 
 ### Batch renaming
 Tools to rename large numbers of files programmatically
 * f2
+* massren
+* nomino
+* pipe-rename
+* rename
+* rnr
 
 ### Build tools
+* alex - Parser written in and used by Haskell
 * autoconf - generate `configure` script from `configure.ac` - part of autotools
 * autogen
 * automake - generate `Makefile.in` template from `Makefile.am`
 * cake - .NET build tool
 * cmake
 * dune
+* flex - classic lexer
 * libtool
+* m4
+* meson
+* mx
+* ninja
+* nuke
+* paket
+* pkg-config
+* shake
 
 ### Calculators
 * bc - classic CLI calculator
@@ -47,12 +73,23 @@ Tools to automatically format code following specific language standards
 * fprettify - Fortran prettifier
 * gersemi - Cmake formatter
 * godoctor - Go refactoring tool
-* go-shfmt
-* gofumpt
-* google-java-format
-* goosebib
-* isort
-* luaformatter
+* go-shfmt - Shell script formatter
+* gofumpt - Go formatter
+* google-java-format - Java formatter
+* goosebib - BibTeX formatter
+* isort - Sort Python imports
+* luaformatter - Lua formatter
+* mdformat - Markdown formatter
+* prettierd - Multi-language prettier
+* pyink - Python formatter 
+* remark-cli- Markdown formatter
+* rubyfmt - Ruby formatter
+* rufo
+* scalafmt - Scala formatter
+* scalariform - Scala formatter
+* sh/gosh
+* stylish-haskell
+* stylua
 
 ### Compilers
 * clang - Clang C compiler
@@ -68,17 +105,25 @@ Tools to automatically format code following specific language standards
 * llvm-tools
 * lld - LLVM linker
 
+### Configuration files
+Tools for working with configuration files
+* dhall
+* go-jsonnet
+
 ### Copying
 * fcp
+* pycp
 * rsync
 * rusync
 
-### Debuggers
-Tools for debugging code, some of which are support the Debug Adapter Protocol
+### Debuggers and profilers
+Tools for debugging and profiling code, some of which are support the Debug Adapter Protocol
 * delve - Go debugger
 * dotnet-diagnostics
 * ilspy - .NET disassembler
-* lldb
+* lldb - LLVM debugger
+* py-spy - Python profiler
+* rbspy - Ruby profiler
 
 ### Diff tools
 Tools for comparing text files
@@ -87,6 +132,7 @@ Tools for comparing text files
 * difftastic
 * diffutils - classic `diff` command
 * git-delta
+* jd - JSON diff and patch 
 
 ### Disk usage management
 Tools to quantify disk usage
@@ -107,17 +153,17 @@ Tools for finding duplicate files
 * ddh
 * fclones
 * kondo
+* periscope
 
 ### File browsers/managers
 * as-tree - print list of paths as a tree
 * broot
 * felix
 * joshuto
-* nnn
-* ranger
-* joshuto
 * lf
 * llama
+* nnn
+* ranger-fm
 
 ### File monitoring
 * entr
@@ -139,7 +185,9 @@ Tools for finding duplicate files
 * lftp
 * lychee
 * ncftp
+* orgalorg 
 * pget - go rewrite of wget
+* rclone
 * wget - simple download tool
 
 ### Git tools
@@ -162,6 +210,10 @@ Git is a very population version control system with a large ecosystem of other 
 * kickstart 
 * lazygit
 * lefthook
+* prr
+* reposurgeon
+* spr
+* stgit
 
 ### Go tools
 Miscellaneous tools for Go
@@ -174,29 +226,25 @@ Miscellaneous tools for Go
 * gnupg
 * gpg-tui
 
+### Help files
+Tools for displaying help files
+* groff (not installed by default)
+* man-db
+* navi
+* tealdeer
+* tldr
+
 ### History managers
 Tools to manage shell history
 * atuin - sync history across multiple machines
 * hstr
+* mcfly
 
-### JDK languages
-* clojure - Common List derivative that runs on JVM
-* groovy
-
-### JSON
-Tools for working with JSON files
-* fx
-* jq - classic tool for querying JSON
-* go-jsonnet
-* gojq - go reimplementation of jq
-* gron - grep for JSON
-* ijq
-* jaq
-* jd
-* jid
-* jsonpp
-* jless
-* jql
+### Language runtimes
+* clojure - Common Lisp derivative that runs on JVM
+* groovy 
+* nodejs
+* scala
 
 ### Language servers and completion engines
 Language servers are a relatively new class of tools that implement the Language Server Protocol for providing completion and linting suggestions to text editors and IDEs.
@@ -223,22 +271,32 @@ Language servers are a relatively new class of tools that implement the Language
 * jdtls - Java
 * jedi-language-server - Python
 * jq-lsp - jq
-* lemmix - XML
-* lua-language-server
-* luau-lsp
-
-### Lexers
-* alex - Parser written in and used by Haskell
-* flex - classic lexer
+* lemminx - XML
+* lua-language-server - Lua
+* luau-lsp - Luau
+* marksman - Markdown
+* neocmakelsp - Cmake language server
+* omnisharp-roslyn - C# language server
+* perl-navigator (not installed by default)
+* perl-pls
+* prosemd-lsp
+* pylyzer
+* python-lsp-server-base
+* remark-language-server
+* ruby-lsp
+* ruff-lsp
+* serve-d
+* sql-language-server
+* solargraph
 
 ### Linters
 Linters make suggested changes to code based on style and best practices guidelines
 * bandit - Identifies common security issues in Python code
 * beautysh - Bash script beautifier
 * bibclean - syntax checking and pretty printing of BibTeX citation files
-* checkmake
-* checkstyle
-* cljstyle
+* checkmake - Makefile linter
+* checkstyle 
+* cljstyle - Clojure linter 
 * codespell - find spelling errors in code
 * commitlint - syntax checking for git commits
 * cppcheck
@@ -246,10 +304,33 @@ Linters make suggested changes to code based on style and best practices guideli
 * fixjson - JSON linter
 * flake8 - Python style linter
 * gitlint-core
-* golangci-lint
-* hadolint
-* hlint
-* jsonlint
+* golangci-lint - Go linter
+* hadolint - Dockerfile linter
+* hlint - Haskell linter
+* jsonlint - JSON linter
+* markdownlint-cli2 - Markdown linter
+* mypy - static type checker for Python
+* npm-groovy-lint - Groovy linter
+* perl-app-perlimports
+* perl-tidy
+* pmd
+* proselint
+* pycodestyle
+* pydocstyle
+* pyflyby
+* pyright
+* radon - code metrics for Python
+* revive - Go linter
+* rubocop
+* ruff - Python linter
+* selene - Lua linter
+* shellcheck
+* shellharden
+* spectral-cli - JSON and YAML linter
+* standardrb - Ruby linter
+* staticcheck - Go linter
+* steep - Ruby type checker
+* syntrax_tree
 
 ### Logging tools
 * angle-grinder - manipulate log files
@@ -257,24 +338,31 @@ Linters make suggested changes to code based on style and best practices guideli
 * fblog - log viewer
 * hyperfine - get run time of commands
 
-### Markdown
-* glow-md - Markdown viewer
+### Media tools
+* imagemagick
+* pdf2svg
+* pdfcpu
+* qpdf
+* svg2pdf
 
 ### Miscellaneous
 * chars 
 * code-minimap
 * coreutils
 * file - identify filetypes
-* fq - jq for binary files
-* grex - tool to generate regular expressions
-* gum
+* gum - design interactive shell scripts
 * hello
-* htmlq
 * inetutils
 * licensor
-
-Media tools
-* imagemagick
+* markdown-toc - generate table of contents for Markdown
+* members - see members of a group
+* moreutils
+* patch - patch changes to code
+* perl-app-cope
+* restic - backup tool
+* scala-cli
+* sttr
+* tagref
 
 ### Multi-format text manipulation
 Tools for manipulating text in multiple formats
@@ -285,16 +373,30 @@ Tools for manipulating text in multiple formats
 * conda-tree
 * dub - D package manager
 
-### Pagers
+### Pagers/viewers
 * bat - Rust rewrite of cat
-* cat (in coreutils) - classic pager
-* ccat
-* colortail
-* less
+* cat (in coreutils) - dump files to screen
+* ccat - Go rewrite of cat with colors
+* colortail - tail with colors
+* csview - viewer for CSV and TSV files
+* csvprintf - viewer for CSV and TSV files
+* fx - JSON viewer
+* glow-md - Markdown viewer
+* jsonpp - JSON viewer
+* jless - JSON viewer
+* less - classic pager
+* mdcat - Markdown viewer\
+* moar
+* page
+* pspg
 
-### Parsers
-* bison - classic parser
-* happy - Parser written in and used by Haskell
+### Parallelization
+* mprocs
+* parallel
+* pueue
+* rargs
+* rush
+* xargs (part of findutils)
 
 ### Process monitors
 Process monitors help you to see what process are running and how many resources they are using
@@ -303,12 +405,24 @@ Process monitors help you to see what process are running and how many resources
 * gotop
 * htop
 * lsof
+* procs
+* smem
+
+### Regular expression
+* grex - tool to generate regular expressions
+* melody - language that compiles to regular expressions
+
+### Remote access
+* openssh
+* rospo
+* rsc-2fa
 
 ### REPL
 * ammonite - Scala REPL
 * dotnet-repl
 * ipython
 * ptpython
+* pry
 
 ### Scripting languages
 Scripting languages generally refer to languages which are interpreted rather than compiled.  They are designed for interactivity and ease of use at the expense of slower performance and often less type safety.
@@ -328,24 +442,34 @@ A shell is an interactive environment in which the user can call other executabl
 * bash - The default shell on many Linux distributions and formerly macOS - this just provides the latest version in case the host copy is too old
 * elvish
 * fish - A "friendly interactive shell" with many nice features that is less compatible with bash
+* murex
+* nsh
 * nushell
+* oh-my-posh - fancy shell configuration
 * oil
 * pwsh (Powershell) - The new shell for Windows (yes it does run on Linux and macOS now)
+* sheldon - shell plugin manager
+* shelltestrunner
+* starship
 * zsh - The default shell for this configuration and the default on macOS
 
 ### Stream editors
 * sad
 * sd
 * sed
+* ssed
+
+### System information
+* macchina
+* neofetch
 
 ### Tabular data
 Tools for working with tabular data
-* csview - viewer for CSV and TSV files
-* csvprintf - viewer for CSV and TSV files
 * csvq
 * datamash
 * dsq
 * duckdb
+* qsv
 
 ### Tags
 * global
@@ -354,17 +478,41 @@ Tools for working with tabular data
 ### Text editors
 * amp
 * emacs
-* hexyl
-* nvim
-* vim
+* hexyl - hex editor
+* mico
+* neovim-remote - remote for neovim
+* nvim - ambitious fork of vim
+* vim - classic modal text editor
 
 ### Text filtering
 * ack - code searching tool written Perl
 * bingrep - grep for binary files written in rust
 * cgrep - code-aware grep tool written in Haskell
 * grep - classic text filtering tool
+* gron - grep for JSON
+* peco
+* percol
 * ripgrep - fast Rust rewrite of grep
+* ripgrep-all - ripgrep with additional features
+* semgrep
+* sift
 * the_silver_searcher - code searching tool written in C
+
+### Text querying
+* fq - jq for binary files
+* go-yq - query YAML
+* gojq - go reimplementation of jq
+* htmlq - query HTML
+* ijq - interactive jq
+* jaq - go reimplementation of jq
+* jid - JSON incremental digger
+* jq - classic tool for querying JSON
+* jql
+* miller - manipulate tabular data
+* octosql
+* prql-compiler
+* pup - query HTML
+* taplo
 
 ### Text selectors
 * choose-rust
@@ -372,12 +520,17 @@ Tools for working with tabular data
 * fzf
 * fzy
 * heatseeker
+* skim
+
+### Trash
+* rm-imporved
+* safe-rm
+* send2trash
 
 ### Version control systems (VCS)
 Version control systems are used to manage changes to codebases
 * breezy - Python 3 rewrite of the now unmaintained `bzr` client for Bazaar VCS
 * cvs
 * jj
-
-### YAML
-* go-yq
+* mercurial
+* subversion
