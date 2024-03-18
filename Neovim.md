@@ -64,8 +64,8 @@ Panes are a useful way to split your neovim session, either to view a one large 
 ## Plugins
 Neovim supports many incredibly powerful plugins that give it the features of a full integrated development environment (IDE) without the complexity and resource usage those tools usually need (see the first section for more on this).  The setup in this repository uses many plugins, some of which do not have many keybindings and are more or less invisible to the user.  This guide will describe only the most important key bindings for select plugins for the sake of brevity.
 
-### Nvim-R
-This plugin gives neovim most of the features of RStudio.  The full documentation can be found at (LINK).  An important concept for Nvim-R is the "leader" key, which is prepended to most commands so as to avoid conflicts with keybindings in the base neovim or other plugins.  This configuration uses `,` as the leader, as suggested in the plugin documentation.  The most important keybindings for Nvim-R include:
+### [Nvim-R](https://github.com/jalvesaq/Nvim-R)
+This plugin gives neovim most of the features of RStudio.  The full documentation can be found [here](https://github.com/jalvesaq/Nvim-R/blob/master/doc/Nvim-R.txt).  An important concept for Nvim-R is the "leader" key, which is prepended to most commands so as to avoid conflicts with keybindings in the base neovim or other plugins.  This configuration uses `,` as the leader, as suggested in the plugin documentation.  The most important keybindings for Nvim-R include:
 * `Space` - pressing this key in Normal mode when an R console is open in a terminal buffer will send whatever line is under the cursor to R console.  Pressing it in Visual or Visual Line mode will send whatever code has been selected to the R console.
 * `,rf` - launch an R console in a terminal buffer below the current text buffer
 * `,rw` - quit the R console and save the workspace
@@ -81,37 +81,38 @@ Other things to note when using Nvim-R:
 * If want to terminate a command in the R console, use `ctrl+c`.  If this does not work, then you will have to use `:q` in Normal mode while in the terminal buffer to kill the whole buffer.  You will lose any unsaved changes to your R workspace, but your R code in your text will still be fine!  You can save it `:w` before doing this just to be safe.
 * Since the object buffer does not show memory usage, use this line in R to see the sizes of all objects in your workspace (LINE), and use the `rm()` function in R to delete objects which are too large.
 
-### Iron-REPL
-The Iron REPL plugin provides an IDE-like interface to any language capable of having a read-eval-print-loop, meaning that code can be sent to some type of interpreter which can evaluate it and print the results, and that this can be done indefinitely.  REPL is the most powerful and efficient way to write code, because it allow the developer to "fail quickly" until the code works as desired.  The Iron REPL plugin supports many languages, although the current focus of the configuration is on supporting Bash/Zsh and Python. Future efforts will try to add support for more languages, although the default configurations may work already for many.  Important keybindings for Iron-REPL are:
-* `,s` - Launch an interpreter in a terminal buffer for the language neovim identifies based on the extension of the file being edited. An error will occur if the file has no extension or Iron-REPL doesn't know what interpreter to use for the extension.
+### [iron.nvim](https://github.com/Vigemus/iron.nvim)
+The iron.nvim plugin provides an IDE-like interface to any language capable of having a read-eval-print-loop, meaning that code can be sent to some type of interpreter which can evaluate it and print the results, and that this can be done indefinitely.  REPL is the most powerful and efficient way to write code, because it allow the developer to "fail quickly" until the code works as desired.  The iron.nvim plugin supports many languages, although the current focus of the configuration is on supporting Bash/Zsh and Python. Future efforts will try to add support for more languages, although the default configurations may work already for many.  Important keybindings for iron.nvim are:
+* `,s` - Launch an interpreter in a terminal buffer for the language neovim identifies based on the extension of the file being edited. An error will occur if the file has no extension or iron.nvim doesn't know what interpreter to use for the extension.
 * `,q` - Quit the interpreter running in the terminal buffer.  Note that unlike in R, most other languages have no notion of a "workspace" and the state of the variable in the interpreter will not be saved.  This is largely irrelevant for shell scripting, and for Python "pickling" is usually used to save the most important variables to objects on the disk.
 
-### NerdCommenter
+### [NerdCommenter](https://github.com/preservim/nerdcommenter)
+**Note:** This will be replaced by a Lua-based plugin in the near future
 Commenting and uncommenting code is an extremely common action taken when editing code.  NerdCommenter provides several simple keybindings to make this simpler:
 * `,cc` - Comment out the current line under the cursor in Normal mode.  In Visual and Visual Line mode, comment out all the selected lines.
 * `,cu` - Uncomment out the current line under the cursor in Normal mode.  In Visual and Visual Line mode, uncomment out all the selected lines.
 
-### vim-visual-multi
+### [vim-visual-multi](https://github.com/mg979/vim-visual-multi)
 Although the advanced find and replace features of base neovim are usually fast and very flexible, sometimes for simple replacements, the multiple cursors approach pioneered by Sublime Text is sometimes more convenient.  vim-visual-multi brings this feature to vim.  
 * In normal mode, pressing `Ctrl+n` will select the current word under the cursor. Pressing it again will select the next occurrence of the same word, and it can be repeated indefinitely until all occurrences are selected.  
 * In Visual or Visual Line mode, pressing `Ctrl+n` will select all the text already selected in Visual mode, and pressing it subsequently will select additional occurrences.
 * Once the instances you want to modify have been selected, you can use `x` or `d` to delete them, or `c` to delete them and *simultaneously* enter insert mode for all of them.  Think of this as an "interactive" find and replace.
 
-### vim-system-copy
+### [vim-system-copy](https://github.com/christoomey/vim-system-copy)
 Neovim has several buffers for local use, but interacting with the system copy buffer for copying between Neovim and other applications is more complex.  [vim-system-copy](https://github.com/christoomey/vim-system-copy) provides a consistent interface to the system copy buffer in Linux and macOS.  It provides several keybindings:
 * `cp` - in Visual or Visual mode, copy the selected text to the system copy buffer
 * `cv` - paste text from the system copy buffer into neovim.  Note that you can also use the default paste command for your system copy buffer (`Commmand-v` on macOS, `Ctrl+v` on Linux and Windows) in most cases
 
 Please note that copying text from `neovim` over SSH currently requires both that `xclip` is installed on the SSH remote host and that an X server is running on the local host.  In the future this will hopefully be replaced with a simpler Wayland-based system!
 
-### Telescope
-[Telescope](https://github.com/nvim-telescope/telescope.nvim) is a powerful fuzzy finder and selection tool.  Currently the only key binding configured with Telescope is `Ctrl+P`, which brings up the most recently edited files.  You can start typing a file name and will return all fuzzy hits, with fewer hits as you type more characters
+### [Telescope](https://github.com/nvim-telescope/telescope.nvim)
+Telescope is a powerful fuzzy finder and selection tool.  Currently the only key binding configured with Telescope is `Ctrl+P`, which brings up the most recently edited files.  You can start typing a file name and will return all fuzzy hits, with fewer hits as you type more characters
 
-### Trouble
-[Trouble](https://github.com/folke/trouble.nvim) is an extra buffer that can be opened to show any issues identified by language servers and linters.  It can be toggled on with `,tt` and hidden again by pressing `,tt`.  If you move your cursor to the Trouble pane with `Ctrl+j`, as you move your cursor over each line, it will move the text buffer above to that line, so that when you press `Ctrl+k`, you will be right on the offending line.
+### [Trouble](https://github.com/folke/trouble.nvim)
+Trouble is an extra buffer that can be opened to show any issues identified by language servers and linters.  It can be toggled on with `,tt` and hidden again by pressing `,tt`.  If you move your cursor to the Trouble pane with `Ctrl+j`, as you move your cursor over each line, it will move the text buffer above to that line, so that when you press `Ctrl+k`, you will be right on the offending line.
 
-### vim-markdown-composer
-[vim-markdown-composer](https://github.com/euclio/vim-markdown-composer) provides an easy to preview Markdown files in a web browser as they are being edited.  Upon opening a .md file (currently restricted to macOS, but it also supports Linux), a new tab or new window in your default browser will be opened with a preview of the file.  Whenever changes are saved to the file, the preview is updated. 
+### [vim-markdown-composer](https://github.com/euclio/vim-markdown-composer)
+vim-markdown-composer provides an easy to preview Markdown files in a web browser as they are being edited.  Upon opening a .md file (currently restricted to macOS, but it also supports Linux), a new tab or new window in your default browser will be opened with a preview of the file.  Whenever changes are saved to the file, the preview is updated. 
 
-### VimTeX
-[VimTex](https://github.com/lervag/vimtex) is a very powerful plugin for editing LaTeX in vim/neovim.  The most important keybinding is `,ll` for starting continuous compilation and `,lk` to stop it.  The continuous compilation will compile the LaTeX file you are editing into a PDF and automatically open it in a PDF viewer.  Currently this is configured to Skim on macOS in this repository, but you can override it to a different editor as needed. 
+### [VimTeX](https://github.com/lervag/vimtex)
+VimTex is a very powerful plugin for editing LaTeX in vim/neovim.  The full documentation can be found [here](https://github.com/lervag/vimtex/blob/master/doc/vimtex.txt). The most important keybinding is `,ll` for starting continuous compilation and `,lk` to stop it.  The continuous compilation will compile the LaTeX file you are editing into a PDF and automatically open it in a PDF viewer.  Currently this is configured to Skim on macOS in this repository, but you can override it to a different editor as needed. 
