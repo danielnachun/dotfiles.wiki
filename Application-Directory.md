@@ -26,7 +26,16 @@ Tools to automatically format code following specific language standards
 * comby
 * dfmt - format D
 * docformatter - format Python docstrings
-* dprint
+* dotnet-format - format .NET languages
+* dprint - multi-language formatter
+* eradicate - remove commented out code
+* fantomas - format F# code
+* fastmod - large scale code refactoring
+* fprettify - Fortran prettifier
+
+### File monitoring
+* entr
+* fswatch
 
 ### Package managers
 * cabal-install - Haskell package manager
@@ -52,7 +61,10 @@ Language servers are a relatively new class of tools that implement the Language
 * digestif - TeX languages
 * dockerfile-language-server-nodejs - Dockerfiles
 * dot-language-server
-* dotnet-format
+* efm-langserver
+* fortls - Fortran
+* fortran-language-server - Fortran
+* fsautocomplete - F#
 
 ### Diff tools
 Tools for comparing text files
@@ -64,6 +76,16 @@ Tools for comparing text files
 ### Duplicate file management
 Tools for finding duplicate files
 * ddh
+* fclones
+
+### Copying
+* fcp
+* rsync
+* rusync
+
+### File search
+* findutils - classic `find` command
+
 
 ### Disk usage management
 Tools to quantify disk usage
@@ -90,7 +112,9 @@ Linters make suggested changes to code based on style and best practices guideli
 * codespell - find spelling errors in code
 * commitlint - syntax checking for git commits
 * cppcheck
-* cpplint
+* cpplint - C++ linter
+* fixjson - JSON linter
+* flake8 - Python style linter
 
 ### Dotfile managers
 * chezmoi
@@ -111,6 +135,8 @@ Tools for working with tabular data
 ### Git tools
 Git is a very population version control system with a large ecosystem of other tools
 * bit-git
+* flint
+* fork-cleaner
 
 ### Text selectors
 * choose-rust
@@ -136,6 +162,8 @@ Scripting languages generally refer to languages which are interpreted rather th
 * awk - classic scripting language for tabular data
 * clojure - Common List derivative that runs on JVM
 * dotnet-script - Use C# as a scripting language
+* erg
+* erubis
 
 ### File browsers
 * as-tree - print list of paths as a tree
@@ -165,9 +193,15 @@ A shell is an interactive environment in which the user can call other executabl
 * ack - code searching tool written Perl
 * bingrep - grep for binary files written in rust
 * cgrep - code-aware grep tool written in Haskell
+* fselect
 * grep - class file filtering tool
 * ripgrep - fast Rust rewrite of grep
 * the_silver_searcher - code searching tool written in C
+
+### JSON
+Tools for working with JSON files
+* fx
+* jq
 
 ### Stream editors
 * sad
@@ -195,9 +229,15 @@ A shell is an interactive environment in which the user can call other executabl
 ### Logging tools
 * angle-grinder - manipulate log files
 * bartib - log run time of commands
+* fblog - log viewer
 
 ### Calculators
 * bc - classic CLI calculator
+* eva
+
+### Batch renaming
+Tools to rename large numbers of files programmatically
+* f2
 
 ### Process monitors
 Process monitors help you to see what process are running and how many resources they are using
@@ -215,3 +255,4 @@ Process monitors help you to see what process are running and how many resources
 * chars 
 * code-minimap
 * coreutils
+* fq - jq for binary files
