@@ -609,6 +609,7 @@ Tools for working with tabular data
 * fzf
 * fzy
 * heatseeker
+* pick
 * skim
 
 ### Trash
