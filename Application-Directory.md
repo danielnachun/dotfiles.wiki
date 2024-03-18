@@ -42,23 +42,27 @@ Tools to rename large numbers of files programmatically
 * autoconf - generate `configure` script from `configure.ac` - part of autotools
 * autogen
 * automake - generate `Makefile.in` template from `Makefile.am`
+* binutils
 * cake - .NET build tool
 * cmake
 * dune
 * flex - classic lexer
 * libtool
+* lld - LLVM linker
 * m4
 * meson
 * mx
 * ninja
 * nuke
 * paket
+* patchelf
 * pkg-config
 * shake
 
 ### Calculators
 * bc - classic CLI calculator
 * eva
+* fend
 * kalker
 
 ### Code formatters
@@ -106,19 +110,24 @@ Tools to automatically format code following specific language standards
 ### Compilers
 * clang - Clang C compiler
 * clangxx - Clang C++ compiler
+* crystal
 * dmd - Digital Mars D compiler (Intel-only)
 * gcc
-* gxx
 * gfortran - GNU Fortran compiler
+* ghc
+* gxx
+* go
 * ldc
+* ocaml
 * rust
+* sbcl
+* zig
 
 ### Compiler tools
 * clang-tools
 * dtools
 * gccdiag
 * llvm-tools
-* lld - LLVM linker
 
 ### Configuration files
 Tools for working with configuration files
@@ -202,6 +211,7 @@ Tools for finding duplicate files
 * aria2 - parallel download tool
 * curl - classic tool for downloading files
 * curlie
+* gcsfuse
 * gdown
 * globus-cli
 * gsutil
@@ -250,6 +260,8 @@ Miscellaneous tools for Go
 ### GPG
 * gnupg
 * gpg-tui
+* pinentry
+* pinentry-mac
 
 ### Help files
 Tools for displaying help files
@@ -299,6 +311,7 @@ Language servers are a relatively new class of tools that implement the Language
 * jedi-language-server - Python
 * jq-lsp - jq
 * lemminx - XML
+* ltex-ls - LaTeX language server
 * lua-language-server - Lua
 * luau-lsp - Luau
 * marksman - Markdown
@@ -322,7 +335,8 @@ Language servers are a relatively new class of tools that implement the Language
 * yaml-language-server
 
 ### Linters
-Linters make suggested changes to code based on style and best practices guidelines
+Linters make suggested changes to code based on style and best practices guidelines 
+* actionlint
 * bandit - Identifies common security issues in Python code
 * beautysh - Bash script beautifier
 * bibclean - syntax checking and pretty printing of BibTeX citation files
@@ -363,6 +377,7 @@ Linters make suggested changes to code based on style and best practices guideli
 * staticcheck - Go linter
 * steep - Ruby type checker
 * syntrax_tree
+* textidote
 * textlint - Linter for prose
 * typos-cli - Linter for prose typos
 * vale - Linter for prose
@@ -379,11 +394,15 @@ Linters make suggested changes to code based on style and best practices guideli
 * time
 
 ### Media tools
+* djvulibre
+* ghostscript
 * imagemagick
 * pdf2svg
 * pdfcpu
 * qpdf
 * svg2pdf
+* tectonic
+* t-rec
 
 ### Miscellaneous
 * chars 
@@ -401,13 +420,15 @@ Linters make suggested changes to code based on style and best practices guideli
 * perl-app-cope
 * restic - backup tool
 * scala-cli
+* skhd
 * sttr
 * tagref
-* tectonic
+* terminal-notifier
 * the-way
 * up
 * util-linux
 * which
+* yabai
 
 ### Multi-format text manipulation
 Tools for manipulating text in multiple formats
@@ -417,6 +438,7 @@ Tools for manipulating text in multiple formats
 * cabal-install - Haskell package manager
 * conda-tree
 * dub - D package manager
+* mas - interface to macOS App Store (macOS only)
 * topgrade - upgrade multiple package managers
 
 ### Pagers/viewers
@@ -453,8 +475,10 @@ Process monitors help you to see what process are running and how many resources
 * gotop
 * htop
 * lsof
+* procps-ng
 * procs
 * smem
+* sysstat
 
 ### Regular expression
 * grex - tool to generate regular expressions
@@ -600,3 +624,12 @@ Version control systems are used to manage changes to codebases
 * jj
 * mercurial
 * subversion
+
+### Virtualization
+* act - Run GitHub Actions locally
+* colima
+* lima
+* docker
+* docker-buildx
+* docker-credential-helper
+* podman-remote
