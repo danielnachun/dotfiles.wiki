@@ -1,9 +1,10 @@
 ## Overview
 This configuration installs a large number of useful programs to provide a complete development environment with minimal effort.  This page will provide an overview of the programs installed by default to make it easier to know what each program is for.
 
-## Archve managers
+## Archive managers
 Tools for compressing and decompressing files in various formats
 * atool - "universal" tool for working with files in many formats - does not implement any compression routines itself, so underlying tools must be installed
+* bzip2
 
 ## History managers
 Tools to manage shell history
@@ -17,6 +18,16 @@ Tools to manage shell history
 ## Code formatters
 Tools to automatically format code following specific language standards
 * autopep8 - automatically format Python code to follow PEP 8 style guide
+* black - strict code formatter for Python
+* cabal-fmt
+* cbfmt
+
+# Package managers
+* cabal-install
+
+# Build tools
+* cake - .NET build tool
+* cmake
 
 ## Language servers
 Language servers are a relatively new class of tools that implement the Language Server Protocol for providing completion and linting suggestions to text editors and IDEs.
@@ -24,19 +35,48 @@ Language servers are a relatively new class of tools that implement the Language
 * awk-language-server - Awk scripts
 * azure-pipelines-language-server - Azure pipelines YAML files
 * bash-language-server - Bash scripts
-* 
+* clojure-lsp
+* cmake-language-server
 
 ## Linters
 Linters make suggested changes to code based on style and best practices guidelines
 * bandit - Identifies common security issues in Python code
-* 
+* beautysh - Bash script beautifier
+* bibclean - syntax checking and pretty printing of BibTeX citation files
+* checkmake
+* checkstyle
+* cljstyle
+* codespell
+
+## Dotfile managers
+* chezmoi
+
+## Git tools
+Git is a very population version control system with a large ecosystem of other tools
+* bit-git
+
+## Text selectors
+* choose-rust
+
+## Compilers
+* clang
+* clangxx
+
+## Compiler tools
+* clang-tools
+
+## Version control systems (VCS)
+Version control systems are used to manage changes to codebases
+* breezy - Python 3 rewrite of the now unmaintained `bzr` client for Bazaar VCS
 
 ## Scripting languages
 Scripting languages generally refer to languages which are interpreted rather than compiled.  They are designed for interactivity and ease of use at the expense of slower performance and often less type safety.
 * awk
+* clojure
 
 ## File browsers
 * as-tree - print list of paths as a tree
+* broot
 * felix
 * joshuto
 * nnn
@@ -59,19 +99,27 @@ A shell is an interactive environment in which the user can call other executabl
 * vim
 
 ## Text filtering
-* ack
-* grep
-* ripgrep
-* the_silver_searcher
+* ack - code searching tool written Perl
+* bingrep - grep for binary files written in rust
+* cgrep - code-aware grep tool written in Haskell
+* grep - class file filtering tool
+* ripgrep - fast Rust rewrite of grep
+* the_silver_searcher - code searching tool written in C
 
 ## Stream editors
 
 ## Pagers
 * bat - Rust rewrite of cat
 * cat (in coreutils) - classic pager
+* ccat
+
+## Lexers
+* alex - Parser written in and used by Haskell
+* flex - classic lexer
 
 ## Parsers
-* alex - Parser written and used by Haskell
+* bison - classic parser
+* happy - Parser written in and used by Haskell
 
 ## REPL
 * ammonite - Scala REPL
@@ -81,9 +129,19 @@ A shell is an interactive environment in which the user can call other executabl
 * bartib - log run time of commands
 
 ## Calculators
+* bc - classic CLI calculator
+
+## Process monitors
+Process monitors help you to see what process are running and how many resources they are using
+* bottom
+* btop
 
 ## Downloaders
 * aria2 - parallel download tool
 * curl - classic tool for downloading files
 * pget - go rewrite of wget
 * wget - simple download tool
+
+## Miscellaneous
+* chars 
+* code-minimap
