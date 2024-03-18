@@ -71,6 +71,7 @@ Tools to help build software packages
 * [shake](https://shakebuild.com) - modern alternative to make for Haskell
 
 ### Calculators
+Tools for numerical calculations on the command line
 * [bc](https://www.gnu.org/software/bc/) - classic CLI calculator
 * [eva](https://github.com/nerdypepper/eva) - alternative to `bc`
 * [fend](https://github.com/printfn/fend) - alternative to `bc`
@@ -78,7 +79,7 @@ Tools to help build software packages
 
 ### Code formatters
 Tools to automatically format code following specific language standards
-* autopep8 - automatically format Python code to follow PEP 8 style guide
+* [autopep8](https://pypi.org/project/autopep8/) - automatically format Python code to follow PEP 8 style guide
 * black - strict code formatter for Python
 * cabal-fmt - format .cabal files
 * cbfmt - format codeblocks in Markdown
