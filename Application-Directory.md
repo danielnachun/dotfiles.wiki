@@ -107,8 +107,11 @@ Tools to automatically format code following specific language standards
 * clang - Clang C compiler
 * clangxx - Clang C++ compiler
 * dmd - Digital Mars D compiler (Intel-only)
+* gcc
+* gxx
 * gfortran - GNU Fortran compiler
 * ldc
+* rust
 
 ### Compiler tools
 * clang-tools
@@ -132,10 +135,12 @@ Tools for working with configuration files
 Tools for debugging and profiling code, some of which are support the Debug Adapter Protocol
 * delve - Go debugger
 * dotnet-diagnostics
+* gdb
 * ilspy - .NET disassembler
 * lldb - LLVM debugger
 * py-spy - Python profiler
 * rbspy - Ruby profiler
+* valgrind
 
 ### Diff tools
 Tools for comparing text files
