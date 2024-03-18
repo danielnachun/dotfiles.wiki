@@ -4,8 +4,9 @@ This configuration installs a large number of useful programs to provide a compl
 ### Archive managers
 Tools for compressing and decompressing files in various formats
 * atool - "universal" tool for working with files in many formats - does not implement any compression routines itself, so underlying tools must be installed
-* bzip2
+* bzip2 - compress and decompress `.bz2` files
 * cpio
+* dtrx - "universal" tool for working with files in many formats - does not implement any compression routines itself, so underlying tools must be installed
 
 ### History managers
 Tools to manage shell history
@@ -20,18 +21,22 @@ Tools to manage shell history
 Tools to automatically format code following specific language standards
 * autopep8 - automatically format Python code to follow PEP 8 style guide
 * black - strict code formatter for Python
-* cabal-fmt
-* cbfmt
+* cabal-fmt - format .cabal files
+* cbfmt - format codeblocks in Markdown
 * comby
-* dfmt
+* dfmt - format D
+* docformatter - format Python docstrings
+* dprint
 
 ### Package managers
-* cabal-install
+* cabal-install - Haskell package manager
 * conda-tree
+* dub - D package manager
 
 ### Build tools
 * cake - .NET build tool
 * cmake
+* dune
 
 ### Language servers and completion engines
 Language servers are a relatively new class of tools that implement the Language Server Protocol for providing completion and linting suggestions to text editors and IDEs.
@@ -45,6 +50,9 @@ Language servers are a relatively new class of tools that implement the Language
 * dcd - D completion
 * diagnostic-languageserver
 * digestif - TeX languages
+* dockerfile-language-server-nodejs - Dockerfiles
+* dot-language-server
+* dotnet-format
 
 ### Diff tools
 Tools for comparing text files
@@ -59,11 +67,17 @@ Tools for finding duplicate files
 
 ### Disk usage management
 Tools to quantify disk usage
+* diskonaut
+* diskus
+* duc
+* duf
+* dust
 * ncdu - ncurses disk usage tool
 
 ### Debuggers
 Tools for debugging code, some of which are support the Debug Adapter Protocol
 * delve - Go debugger
+* dotnet-diagnostics
 
 ### Linters
 Linters make suggested changes to code based on style and best practices guidelines
@@ -87,10 +101,12 @@ Tools for manipulating text in multiple formats
  
 ### Tabular data
 Tools for working with tabular data
-* csview 
-* csvprintf
+* csview - viewer for CSV and TSV files
+* csvprintf - viewer for CSV and TSV files
 * csvq
 * datamash
+* dsq
+* duckdb
 
 ### Git tools
 Git is a very population version control system with a large ecosystem of other tools
@@ -107,6 +123,8 @@ Git is a very population version control system with a large ecosystem of other 
 
 ### Compiler tools
 * clang-tools
+* dtools
+* llvm-tools
 
 ### Version control systems (VCS)
 Version control systems are used to manage changes to codebases
@@ -115,8 +133,9 @@ Version control systems are used to manage changes to codebases
 
 ### Scripting languages
 Scripting languages generally refer to languages which are interpreted rather than compiled.  They are designed for interactivity and ease of use at the expense of slower performance and often less type safety.
-* awk
-* clojure
+* awk - classic scripting language for tabular data
+* clojure - Common List derivative that runs on JVM
+* dotnet-script - Use C# as a scripting language
 
 ### File browsers
 * as-tree - print list of paths as a tree
@@ -171,6 +190,7 @@ A shell is an interactive environment in which the user can call other executabl
 
 ### REPL
 * ammonite - Scala REPL
+* dotnet-repl
 
 ### Logging tools
 * angle-grinder - manipulate log files
