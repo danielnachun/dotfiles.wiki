@@ -22,6 +22,11 @@ Tools for compressing and decompressing files in various formats
 * pixz
 * plzip
 * tar
+* unar
+* unzip
+* xz
+* zip
+* zstd
 
 ### Batch renaming
 Tools to rename large numbers of files programmatically
@@ -90,6 +95,13 @@ Tools to automatically format code following specific language standards
 * sh/gosh
 * stylish-haskell
 * stylua
+* tidy-html5
+* uncrusfity - Beautify C++ code
+* usort - Python import sorter
+* xmlformatter
+* yamlfmt
+* yapf - Yet another python formatter
+* zprint - Clojure formatter
 
 ### Compilers
 * clang - Clang C compiler
@@ -133,6 +145,7 @@ Tools for comparing text files
 * diffutils - classic `diff` command
 * git-delta
 * jd - JSON diff and patch 
+* zet
 
 ### Disk usage management
 Tools to quantify disk usage
@@ -164,12 +177,17 @@ Tools for finding duplicate files
 * llama
 * nnn
 * ranger-fm
+* tere
+* tre-command
+* tree
+* xplr
 
 ### File monitoring
 * entr
 * fswatch
 * gaze
 * hwatch
+* watchexec
 
 ### File search
 * findutils - classic `find` command
@@ -189,6 +207,7 @@ Tools for finding duplicate files
 * pget - go rewrite of wget
 * rclone
 * wget - simple download tool
+* xh
 
 ### Git tools
 Git is a very population version control system with a large ecosystem of other tools
@@ -214,6 +233,7 @@ Git is a very population version control system with a large ecosystem of other 
 * reposurgeon
 * spr
 * stgit
+* tig
 
 ### Go tools
 Miscellaneous tools for Go
@@ -232,6 +252,7 @@ Tools for displaying help files
 * man-db
 * navi
 * tealdeer
+* texinfo
 * tldr
 
 ### History managers
@@ -239,6 +260,7 @@ Tools to manage shell history
 * atuin - sync history across multiple machines
 * hstr
 * mcfly
+* zoxide
 
 ### Language runtimes
 * clojure - Common Lisp derivative that runs on JVM
@@ -279,15 +301,20 @@ Language servers are a relatively new class of tools that implement the Language
 * omnisharp-roslyn - C# language server
 * perl-navigator (not installed by default)
 * perl-pls
-* prosemd-lsp
+* prosemd-lsp - Markdown prose
 * pylyzer
 * python-lsp-server-base
 * remark-language-server
 * ruby-lsp
-* ruff-lsp
-* serve-d
-* sql-language-server
-* solargraph
+* ruff-lsp - Python
+* serve-d - D
+* sql-language-server - SQL
+* solargraph - Ruby 
+* terraform-ls - Terraform
+* texlab
+* vim-language-server
+* vscode-json-languageserver
+* yaml-language-server
 
 ### Linters
 Linters make suggested changes to code based on style and best practices guidelines
@@ -331,12 +358,20 @@ Linters make suggested changes to code based on style and best practices guideli
 * staticcheck - Go linter
 * steep - Ruby type checker
 * syntrax_tree
+* textlint - Linter for prose
+* typos-cli - Linter for prose typos
+* vale - Linter for prose
+* vim-vint - Vimscript linter
+* vulture - Identify dead code in Python
+* yamlfix
+* yamllint
 
 ### Logging tools
 * angle-grinder - manipulate log files
 * bartib - log run time of commands
 * fblog - log viewer
 * hyperfine - get run time of commands
+* time
 
 ### Media tools
 * imagemagick
@@ -363,6 +398,11 @@ Linters make suggested changes to code based on style and best practices guideli
 * scala-cli
 * sttr
 * tagref
+* tectonic
+* the-way
+* up
+* util-linux
+* which
 
 ### Multi-format text manipulation
 Tools for manipulating text in multiple formats
@@ -372,6 +412,7 @@ Tools for manipulating text in multiple formats
 * cabal-install - Haskell package manager
 * conda-tree
 * dub - D package manager
+* topgrade - upgrade multiple package managers
 
 ### Pagers/viewers
 * bat - Rust rewrite of cat
@@ -389,6 +430,8 @@ Tools for manipulating text in multiple formats
 * moar
 * page
 * pspg
+* tv
+* viu
 
 ### Parallelization
 * mprocs
@@ -416,6 +459,8 @@ Process monitors help you to see what process are running and how many resources
 * openssh
 * rospo
 * rsc-2fa
+* xauth
+* xclip
 
 ### REPL
 * ammonite - Scala REPL
@@ -451,6 +496,7 @@ A shell is an interactive environment in which the user can call other executabl
 * sheldon - shell plugin manager
 * shelltestrunner
 * starship
+* xonsh
 * zsh - The default shell for this configuration and the default on macOS
 
 ### Stream editors
@@ -462,6 +508,7 @@ A shell is an interactive environment in which the user can call other executabl
 ### System information
 * macchina
 * neofetch
+* zenith
 
 ### Tabular data
 Tools for working with tabular data
@@ -470,10 +517,17 @@ Tools for working with tabular data
 * dsq
 * duckdb
 * qsv
+* tsv-utils
 
 ### Tags
 * global
+* ttags - generate ctags with Tree Sitter
 * universal-ctags
+
+### Terminal demultiplexer
+* tmux
+* tmuxinator
+* zellij
 
 ### Text editors
 * amp
@@ -513,6 +567,12 @@ Tools for working with tabular data
 * prql-compiler
 * pup - query HTML
 * taplo
+* teip
+* tuc
+* xmlformatter
+* xmlto
+* xq - XML and HTML querying
+* yj - convert between YAML, TOML, JSON and HCL
 
 ### Text selectors
 * choose-rust
@@ -526,6 +586,7 @@ Tools for working with tabular data
 * rm-imporved
 * safe-rm
 * send2trash
+* trash-cli
 
 ### Version control systems (VCS)
 Version control systems are used to manage changes to codebases
