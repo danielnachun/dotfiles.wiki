@@ -1,32 +1,34 @@
 ### Overview
 This configuration installs a large number of useful programs to provide a complete development environment with minimal effort.  This page will provide an overview of the programs installed by default to make it easier to know what each program is for.
 
+In addition the links to the homepage of each tool, there are several ways you can find help for how to use each tool:
+* Most tools have a built-in help that can be displayed by running their built-in help with `TOOL_NAME -h` or `TOOL_NAME --help`.
+* Some tools also have a man page that can be accessed using `man TOOL_NAME`.
+* Some tools also have simplified man pages provided by (tldr.sh)[https://tldr.sh], which can be displayed using `tldr TOOL_NAME`.
+
 ### Archive managers
 Tools for compressing and decompressing files in various formats
-* atool - "universal" tool for working with files in many formats - does not implement any compression routines itself, so underlying tools must be installed
-* bison - classic parser
-* bzip2 - compress and decompress `.bz2` files
-* cpio
-* dtrx - "universal" tool for working with files in many formats - does not implement any compression routines itself, so underlying tools must be installed
-* go-archiver
-* gzip
-* happy - Parser written in and used by Haskell
-* lzip
-* lzop
-* ocdc
-* ouch
-* p7zip
-* pax
-* pbzip2
-* pigz
-* pixz
-* plzip
-* tar
-* unar
-* unzip
-* xz
-* zip
-* zstd
+* [atool](https://www.nongnu.org/atool/) - "universal" tool for working with archives in many formats - does not implement any compression routines itself, so underlying tools must be installed
+* [bzip2](https://sourceware.org/bzip2/) - compress and decompress `.bz2` files
+* [cpio](https://www.gnu.org/software/cpio/) - compress and decompress `.cpio` files
+* [dtrx](https://github.com/dtrx-py/dtrx) - "universal" tool for working with archives in many formats - does not implement any compression routines itself, so underlying tools must be installed
+* [go-archiver](https://github.com/mholt/archiver) - "universal" tool for working with archives - uses its own builtin implementations
+* [gzip](https://www.gnu.org/software/gzip/) - compress and decompress `.gz` files
+* [lzip](https://www.nongnu.org/lzip/) - compress and decompress `.lz` files
+* [lzop](https://www.lzop.org) - compress and decompress `.lzo` files
+* [ouch](https://github.com/ouch-org/ouch) - "universal" tool for working with archives - uses its own builtin implementations
+* [p7zip](https://p7zip.sourceforge.net) - compress and decompress `.7z` files and some other file types
+* [pax](https://www.mirbsd.org/pax.htm) - legacy alternative to GNU `tar`
+* [pbzip2](http://compression.great-site.net/pbzip2) - parallel `bzip2` 
+* [pigz](https://zlib.net/pigz/) - parallel `gzip`
+* [pixz](https://github.com/vasi/pixz) - parallel `xz`
+* [plzip](https://www.nongnu.org/lzip/plzip.html) - parallel `lzip`
+* [tar](https://www.gnu.org/software/tar/) - classic archiver manager for `.tar` files
+* [unar](https://theunarchiver.com/command-line) - "universal" tool for extracting with archives - uses its own builtin implementations
+* [unzip](https://infozip.sourceforge.net/UnZip.html) - decompress `.zip` archives
+* [xz](https://xz.tukaani.org/xz-utils/) - compress and decompress `.xz` archives
+* [zip](https://infozip.sourceforge.net/Zip.html) - compress `.zip` archives
+* [zstd](http://facebook.github.io/zstd/) - compress and decompress `.zstd` archives
 
 ### Batch renaming
 Tools to rename large numbers of files programmatically
@@ -43,10 +45,12 @@ Tools to rename large numbers of files programmatically
 * autogen
 * automake - generate `Makefile.in` template from `Makefile.am`
 * binutils
+* bison - classic parser
 * cake - .NET build tool
 * cmake
 * dune
 * flex - classic lexer
+* happy - Parser written in and used by Haskell
 * libtool
 * lld - LLVM linker
 * m4
@@ -89,6 +93,7 @@ Tools to automatically format code following specific language standards
 * isort - Sort Python imports
 * luaformatter - Lua formatter
 * mdformat - Markdown formatter
+* [ocdc]()
 * prettierd - Multi-language prettier
 * pyink - Python formatter 
 * remark-cli- Markdown formatter
