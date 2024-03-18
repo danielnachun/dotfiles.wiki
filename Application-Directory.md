@@ -32,42 +32,48 @@ Tools for compressing and decompressing files in various formats
 
 ### Batch renaming
 Tools to rename large numbers of files programmatically
-* f2
-* massren
-* nomino
-* pipe-rename
-* rename
-* rnr
+* [f2](https://github.com/ayoisaiah/f2) - Batch renaming utility
+* [massren](https://github.com/laurent22/massren) - Rename files in your text editor
+* [nomino](https://github.com/yaa110/nomino) - Batch renaming utility
+* [pipe-rename](https://github.com/marcusbuffett/pipe-rename) - Rename files in your text editor
+* [rename](http://plasmasturm.org/code/rename/) - Batch renaming utility
+* [rnr](https://github.com/ismaelgv/rnr) - Batch renaming utility
 
 ### Build tools
-* alex - Parser written in and used by Haskell
-* autoconf - generate `configure` script from `configure.ac` - part of autotools
-* autogen
-* automake - generate `Makefile.in` template from `Makefile.am`
-* binutils
-* bison - classic parser
-* cake - .NET build tool
-* cmake
-* dune
-* flex - classic lexer
-* happy - Parser written in and used by Haskell
-* libtool
-* lld - LLVM linker
-* m4
-* meson
-* mx
-* ninja
-* nuke
-* paket
-* patchelf
-* pkg-config
-* shake
+* [alex](https://github.com/haskell/alex) - Parser written in and used by Haskell
+* ant
+* [autoconf](https://www.gnu.org/software/autoconf/) - generate `configure` script from `configure.ac` - part of autotools
+* [autogen](https://autogen.sourceforge.net) - template processor
+* [automake](https://www.gnu.org/software/automake/) - generate `Makefile.in` template from `Makefile.am` - part of autotools
+* [binutils](https://www.gnu.org/software/binutils/) - tools for building and modify binaries
+* [bison](https://www.gnu.org/software/bison/) - classic parser
+* [cake](https://cakebuild.net) - .NET build tool
+* [cmake](https://cmake.org) - modern C/C++ build tool
+* [dune](https://dune.build) - OCaml build tool
+* [fake](https://fake.build) - F# build tool
+* [flex](https://github.com/westes/flex) - classic lexer
+* [happy](https://github.com/haskell/happy) - Parser written in and used by Haskell
+* ivy
+* [libtool](https://www.gnu.org/software/libtool/) - tool to build shared libraries - part of autotools
+* [lld](https://lld.llvm.org) - LLVM linker
+* [m4](https://www.gnu.org/software/m4/) - classic macro processor
+* maven
+* [meson](https://mesonbuild.com) - modern build system for many languages
+* mill
+* [mx](https://github.com/graalvm/mx) - GraalVM build tool
+* [ninja](https://ninja-build.org) - modern alternative to make
+* [nuke](https://nuke.build) - .NET build tool
+* [paket](https://fsprojects.github.io/Paket/) - .NET dependency manager
+* [patchelf](https://github.com/NixOS/patchelf) - patch RPATH and dynamic linker of ELF files
+* [pkg-config](https://www.freedesktop.org/wiki/Software/pkg-config/) - tool to find compiler flags
+* sbt
+* [shake](https://shakebuild.com) - modern alternative to make for Haskell
 
 ### Calculators
-* bc - classic CLI calculator
-* eva
-* fend
-* kalker
+* [bc](https://www.gnu.org/software/bc/) - classic CLI calculator
+* [eva](https://github.com/nerdypepper/eva) - alternative to `bc`
+* [fend](https://github.com/printfn/fend) - alternative to `bc`
+* [kalker](https://github.com/PaddiM8/kalker) - sophisticated calculator
 
 ### Code formatters
 Tools to automatically format code following specific language standards
