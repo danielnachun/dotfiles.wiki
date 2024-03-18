@@ -40,6 +40,7 @@ Tools to rename large numbers of files programmatically
 * [rnr](https://github.com/ismaelgv/rnr) - Batch renaming utility
 
 ### Build tools
+Tools to help build software packages
 * [alex](https://github.com/haskell/alex) - Parser written in and used by Haskell
 * ant
 * [autoconf](https://www.gnu.org/software/autoconf/) - generate `configure` script from `configure.ac` - part of autotools
