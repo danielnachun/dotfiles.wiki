@@ -115,8 +115,9 @@ Tools to automatically format code following specific language standards
 * [tidy-html5](http://www.html-tidy.org) - HTML formatter
 * [uncrusfity](https://github.com/uncrustify/uncrustify) - Beautify C++ code
 * [usort](https://pypi.org/project/usort/) - Python import sorter
-* [xmlformatter] - XML formatter
-* [yamlfmt](https://pypi.org/project/xmlformatter/) - YAML formatter
+* [xmlformatter](https://pypi.org/project/xmlformatter/) - XML formatter
+* [yamlfix](https://lyz-code.github.io/yamlfix/) - YAML formatter
+* [yamlfmt](https://github.com/mmlb/yamlfmt) - YAML formatter
 * [yapf](https://pypi.org/project/yapf/) - Yet another python formatter
 * [zprint](https://github.com/kkinnear/zprint) - Clojure formatter
 
@@ -396,7 +397,6 @@ Linters make suggested changes to code based on style and best practices guideli
 * vale - Linter for prose
 * vim-vint - Vimscript linter
 * vulture - Identify dead code in Python
-* yamlfix
 * yamllint
 
 ### Logging tools
