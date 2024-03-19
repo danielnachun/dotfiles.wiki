@@ -95,10 +95,14 @@ Tools to automatically format code following specific language standards
 * [fprettify](https://pypi.org/project/fprettify/) - Fortran prettifier
 * [gersemi](https://pypi.org/project/gersemi/) - Cmake formatter
 * [godoctor](https://github.com/godoctor/godoctor) - Go refactoring tool
+* [goimports-reviser](https://github.com/incu6us/goimports-reviser) - Go imports sorter
+* [gomodifytags](https://github.com/fatih/gomodifytags) - modify Go struct tags
 * [go-shfmt](https://github.com/mvdan/sh) - Shell script formatter
 * [gofumpt](https://github.com/mvdan/gofumpt) - Go formatter
+* [golines](https://github.com/segmentio/golines) - Go formatter to fix long lines
 * [google-java-format](https://github.com/google/google-java-format) - Java formatter
 * [goosebib](https://github.com/tdegeus/GooseBib) - BibTeX formatter
+* [impl](https://github.com/josharian/impl) - generate stubs for Go interface
 * [isort](https://pypi.org/project/isort/) - Sort Python imports
 * [luaformatter](https://github.com/Koihik/LuaFormatter) - Lua formatter
 * [mdformat](https://mdformat.readthedocs.io/en/stable/) - Markdown formatter
@@ -272,39 +276,42 @@ Git is a very population version control system with a large ecosystem of other 
 * [stgit](https://stacked-git.github.io) - manage git commits as stacks of patches
 * [tig](https://jonas.github.io/tig/) - ncurses interface for git
 
-### Go tools
-Miscellaneous tools for Go
-* goimports-reviser
-* golines
-* gomodifytags
-* impl
-
-### GPG
-* gnupg
-* gpg-tui
-* pinentry
-* pinentry-mac
+### PGP
+Tools to work with PGP, a data signature and encryption standard
+* [gnupg](https://gnupg.org) - GNU PGP client
+* [gpg-tui](https://github.com/orhun/gpg-tui) - GnuPG key manager
+* [pinentry](https://github.com/gpg/pinentry) - password entry tool useful for PGP keys
+* [pinentry-mac](https://github.com/gpg/pinentry) - password entry tool that uses the macOS keychain (macOS only)
 
 ### Help files
-Tools for displaying help files
-* groff (not installed by default)
-* man-db
-* navi
-* tealdeer
-* texinfo
-* tldr
+Tools for displaying help files such as manual (man) pages
+* [groff](https://www.gnu.org/software/groff/) - typesetting system often used for man pages
+* [man-db](https://man-db.nongnu.org) - database and viewer for man pages
+* [navi](https://github.com/denisidoro/navi) - interactive cheatsheet tool
+* [tealdeer](https://github.com/dbrgn/tealdeer) - tldr client in rust
+* [texinfo](https://www.gnu.org/software/texinfo/) - documentation format
+* [tldr](https://github.com/tldr-pages/tldr-c-client) - tldr client in C
 
 ### History managers
 Tools to manage shell history
-* atuin - sync history across multiple machines
-* hstr
-* mcfly
-* zoxide
+* [atuin](https://github.com/atuinsh/atuin) - sync history across multiple machines
+* [hstr](https://github.com/dvorka/hstr) - history suggestion box
+* [mcfly](https://github.com/cantino/mcfly) - shell history search
 
 ### Language runtimes
 * clojure - Common Lisp derivative that runs on JVM
+* dotnet-script - Use C# as a scripting language
+* erg
+* erubis
+* gawk - classic scripting language for tabular data
+* goawk
 * groovy 
+* guile
+* lua
 * nodejs
+* perl
+* python
+* ruby
 * scala
 
 ### Language servers and completion engines
@@ -450,6 +457,7 @@ Linters make suggested changes to code based on style and best practices guideli
 * util-linux
 * which
 * yabai
+* [zoxide](https://github.com/ajeetdsouza/zoxide) - smarter cd command
 
 ### Multi-format text manipulation
 Tools for manipulating text in multiple formats
@@ -519,18 +527,6 @@ Process monitors help you to see what process are running and how many resources
 * ptpython
 * pry
 
-### Scripting languages
-Scripting languages generally refer to languages which are interpreted rather than compiled.  They are designed for interactivity and ease of use at the expense of slower performance and often less type safety.
-* dotnet-script - Use C# as a scripting language
-* erg
-* erubis
-* gawk - classic scripting language for tabular data
-* goawk
-* guile
-* lua
-* perl
-* python
-* ruby
 
 ### Shells
 A shell is an interactive environment in which the user can call other executables, in some cases piping together the output of one tool to the input of another, or saving the output to a file
