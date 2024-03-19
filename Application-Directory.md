@@ -164,80 +164,87 @@ Tools for debugging and profiling code, some of which are support the Debug Adap
 
 ### Diff tools
 Tools for comparing text files
-* diff-so-fancy
-* diffr
-* difftastic
-* diffutils - classic `diff` command
-* git-delta
-* jd - JSON diff and patch 
-* zet
+* [diff-so-fancy](https://github.com/so-fancy/diff-so-fancy) - fancy diffs
+* [diffr](https://github.com/mookid/diffr) - word by word diffs
+* [difftastic](https://difftastic.wilfred.me.uk) - structural diff tool that understands syntax
+* [diffutils](https://www.gnu.org/software/diffutils/) - classic `diff` command
+* [git-delta](https://dandavison.github.io/delta/) - syntax highlight diff
+* [jd](https://github.com/josephburnett/jd) - JSON diff and patch 
+* [zet](https://github.com/yarrow/zet) - set operations between files
 
 ### Disk usage management
 Tools to quantify disk usage
-* diskonaut
-* diskus
-* duc
-* duf
-* dust
-* gdu
-* godu
-* ncdu - ncurses disk usage tool
+* [df](https://www.gnu.org/software/coreutils/manual/html_node/df-invocation.html) - classic disk usage utility
+* [diskonaut](https://github.com/imsnif/diskonaut) - Terminal disk space navigator
+* [diskus](https://github.com/sharkdp/diskus) - A minimal, fast alternative to 'du -sh'
+* [du](https://www.gnu.org/software/coreutils/manual/html_node/du-invocation.html#du-invocation) - classic disk usage utility
+* [duc](https://github.com/zevv/duc) - a library and suite of tools for inspecting disk usage
+* [duf](https://github.com/muesli/duf) - a better 'df' alternative
+* [dust](https://github.com/bootandy/dust) - A more intuitive version of du in rust
+* [gdu](https://github.com/dundee/gdu) - Fast disk usage analyzer with console interface written in Go
+* [godu](https://github.com/viktomas/godu) - Simple golang utility helping to discover large files/folders
+* [ncdu](https://dev.yorhel.nl/ncdu) - ncurses disk usage tool
 
 ### Dotfile managers
-* chezmoi
+Tools for managing configuration files
+* [chezmoi](https://www.chezmoi.io) - Dotfile manager used to set up this configuration
 
-### Duplicate file management
+### Duplicate file management and file cleanup
 Tools for finding duplicate files
-* ddh
-* fclones
-* kondo
-* periscope
+* [ddh](https://github.com/darakian/ddh) - duplicate file finder
+* [fclones](https://github.com/pkolaczk/fclones) - duplicate file finder
+* [kondo](https://github.com/tbillington/kondo) - Cleans dependencies and build artifacts from your projects.
+* [periscope](https://github.com/anishathalye/periscope) - duplicate file finder
 
 ### File browsers/managers
-* as-tree - print list of paths as a tree
-* broot
-* felix
-* joshuto
-* lf
-* llama
-* nnn
-* ranger-fm
-* tere
-* tre-command
-* tree
-* xplr
+Tools to browser and manage files
+* [as-tree](https://github.com/jez/as-tree) - print list of paths as a tree
+* [broot](https://github.com/Canop/broot) - alternative to `tree`
+* [felix](https://kyoheiu.dev/felix/) - TUI file manager
+* [joshuto](https://github.com/kamiyaa/joshuto) - ranger-like file manager
+* [lf](https://github.com/gokcehan/lf) - ranger-like file manager
+* [llama](https://github.com/antonmedv/walk) - simple file manager 
+* [nnn](https://github.com/jarun/nnn) -  unorthodox terminal file manager
+* [ranger-fm](https://github.com/ranger/ranger) - vim-inspired filemanager for the console
+* [tere](https://github.com/mgunyho/tere) - Terminal file explorer
+* [tre-command](https://github.com/dduan/tre) - improved `tree` command
+* [tree](https://gitlab.com/OldManProgrammer/unix-tree) - classic command to view file tree 
+* [xplr](https://xplr.dev) - hackable, minimal, fast TUI file explorer
 
-### File monitoring
-* entr
-* fswatch
-* gaze
-* hwatch
-* watchexec
+### File monitoring;
+Tools that trigger actions when a file is modified
+* [entr](https://github.com/eradman/entr) - Run arbitrary commands when files change
+* [fswatch](https://github.com/emcrisostomo/fswatch) - cross-platform file change monitor with multiple backends
+* [gaze](https://github.com/wtetsu/gaze) - Executes commands when files change
+* [hwatch](https://github.com/blacknon/hwatch) - modern alternative to watch
+* [watchexec](https://github.com/watchexec/watchexec) - Executes commands in response to file modifications
 
 ### File search
-* findutils - classic `find` command
-* fd-find
+Tools to search for files
+* [findutils](https://www.gnu.org/software/findutils/) - classic `find` command
+* [fd-find](https://github.com/sharkdp/fd) - simple, fast and user-friendly alternative to 'find'
 
-### File transfer
-* aria2 - parallel download tool
-* curl - classic tool for downloading files
-* curlie
-* fcp
-* gcsfuse
-* gdown
-* globus-cli
-* gsutil
-* lftp
-* lychee
-* ncftp
-* orgalorg 
-* pget - go rewrite of wget
-* pycp
-* rclone
-* rsync
-* rusync
-* wget - simple download tool
-* xh
+### File transfer and copying
+Tools for copying and transferring files locally and remotely
+* [aria2](https://aria2.github.io) - parallel download tool
+* [curl](https://curl.se) - classic tool for downloading files
+* [curlie](https://github.com/rs/curlie) - modern curl alternative
+* [fcp](https://github.com/Svetlitski/fcp) - faster alternative to cp
+* [gcsfuse](https://github.com/GoogleCloudPlatform/gcsfuse) - FUSE backend to Google Cloud storage (Linux-only)
+* [gdown](https://github.com/wkentaro/gdown) - Google Drive downloader
+* [globus-cli](https://docs.globus.org/cli/) - CLI interface to globus
+* [gsutil](https://cloud.google.com/storage/docs/gsutil) - CLI interface to Google Cloud storage
+* [lftp](https://lftp.yar.ru) - FTP client
+* [lychee](https://github.com/lycheeverse/lychee) - link checker
+* [ncftp](https://www.ncftp.com/ncftp/) - ncurses FTP client
+* [orgalorg](https://github.com/reconquest/orgalorg) - parallel SSH and file synchronization tool
+* [pget](https://github.com/Code-Hex/pget) - go rewrite of wget
+* [pycp](https://pypi.org/project/pycp/) - cp with a progressbar
+* [rclone](https://rclone.org) - cloud storage sync tool
+* [rsync](https://rsync.samba.org) - classic file sync tool
+* [rusync](https://github.com/your-tools/rusync) - rsync rewrite in Rust
+* [wget](https://www.gnu.org/software/wget/) - simple download tool
+* [xh](https://github.com/ducaale/xh) - fast http request tool
 
 ### Git tools
 Git is a very population version control system with a large ecosystem of other tools
