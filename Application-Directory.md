@@ -122,48 +122,45 @@ Tools to automatically format code following specific language standards
 * [zprint](https://github.com/kkinnear/zprint) - Clojure formatter
 
 ### Compilers
-* clang - Clang C compiler
-* clangxx - Clang C++ compiler
-* crystal
-* dmd - Digital Mars D compiler (Intel-only)
-* gcc
-* gfortran - GNU Fortran compiler
-* ghc
-* gxx
-* go
-* ldc
-* ocaml
-* rust
-* sbcl
-* zig
+Compilers translate systems programming languages to native machine code
+* [clang](https://clang.llvm.org) - Clang C compiler (part of LLVM) 
+* [clangxx](https://clang.llvm.org) - Clang C++ compiler (part of LLVM)
+* [crystal](https://crystal-lang.org) - Crystal compiler
+* [dmd](https://wiki.dlang.org/Development_tools) - Digital Mars D compiler (Intel-only)
+* [gcc](https://gcc.gnu.org) - GNU C compiler (part of GCC)
+* [gfortran](https://gcc.gnu.org) - GNU Fortran compiler (part of GCC)
+* [ghc](https://www.haskell.org/ghc/) - Glasgow Haskell Compiler
+* [gxx](https://gcc.gnu.org) - GNU C++ compiler (part of GCC)
+* [go](https://go.dev) - Go compiler
+* [ldc](https://wiki.dlang.org/LDC) - LLVM-based D compiler
+* [ocaml](https://ocaml.org) - OCaml compiler
+* [rust](https://www.rust-lang.org) - Rust compiler
+* [sbcl](https://www.sbcl.org) - Steel Bank Common List compiler
+* [zig](https://ziglang.org) - Zig compiler
 
 ### Compiler tools
-* clang-tools
-* dtools
-* gccdiag
-* llvm-tools
+Miscellaneous tools for working with compilers
+* [clang-tools](https://clang.llvm.org) - Tools for Clang 
+* [dtools](https://dlang.org) - Tools for D compilers
+* [llvm-tools](https://llvm.org) - Tools for LLVM
 
 ### Configuration files
 Tools for working with configuration files
-* dhall
-* go-jsonnet
-
-### Copying
-* fcp
-* pycp
-* rsync
-* rusync
+* [dhall](https://dhall-lang.org)
+* [go-jsonnet](https://github.com/google/go-jsonnet)
 
 ### Debuggers and profilers
 Tools for debugging and profiling code, some of which are support the Debug Adapter Protocol
-* delve - Go debugger
-* dotnet-diagnostics
-* gdb
-* ilspy - .NET disassembler
-* lldb - LLVM debugger
-* py-spy - Python profiler
-* rbspy - Ruby profiler
-* valgrind
+* [delve](https://github.com/go-delve/delve) - Go debugger
+* [dotnet-diagnostics](https://github.com/dotnet/diagnostics) - Diagnostic and debugging tools for .NET
+* [gdb](https://sourceware.org/gdb/) - GNU Debugger (Intel only)
+* [gccdiag](https://gitlab.com/andrejr/gccdiag) - Diagnostic flags for GCC
+* [ilspy](https://sourceware.org/gdb/) - .NET disassembler
+* [lldb](https://lldb.llvm.org) - LLVM debugger
+* [netcoredbg](https://github.com/Samsung/netcoredbg) - .NET debugger
+* [py-spy](https://github.com/benfred/py-spy) - Python profiler
+* [rbspy](https://rbspy.github.io) - Ruby profiler
+* [valgrind](https://valgrind.org) - Memory management and debugging tool (Linux-only)
 
 ### Diff tools
 Tools for comparing text files
@@ -225,6 +222,7 @@ Tools for finding duplicate files
 * aria2 - parallel download tool
 * curl - classic tool for downloading files
 * curlie
+* fcp
 * gcsfuse
 * gdown
 * globus-cli
@@ -234,7 +232,10 @@ Tools for finding duplicate files
 * ncftp
 * orgalorg 
 * pget - go rewrite of wget
+* pycp
 * rclone
+* rsync
+* rusync
 * wget - simple download tool
 * xh
 
