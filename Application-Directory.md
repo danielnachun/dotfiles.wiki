@@ -248,29 +248,29 @@ Tools for copying and transferring files locally and remotely
 
 ### Git tools
 Git is a very population version control system with a large ecosystem of other tools
-* bit-git
-* fetch
-* flint
-* fork-cleaner
-* gh - GitHub CLI client
-* ghorg
-* git
-* git-absorb
-* git-cliff
-* git-extras
-* git-imerge
-* git-town
-* gitql
-* gitui
-* go-ghq - clone Github repositories
-* kickstart 
-* lazygit
-* lefthook
-* prr
-* reposurgeon
-* spr
-* stgit
-* tig
+* [bit-git](https://github.com/chriswalz/bit) - modern git CLI
+* [fetch](https://github.com/gruntwork-io/fetch) - download files from GitHub repos
+* [flint](https://github.com/pengwynn/flint) - check your project for common sources of contributor friction
+* [fork-cleaner](https://github.com/caarlos0/fork-cleaner) - clean up unused forks on your GitHub account
+* [gh](https://cli.github.com) - GitHub CLI client
+* [ghorg](https://github.com/gabrie30/ghorg) - clone all git repositories from an organization or user
+* [git](https://git-scm.com) - original git client
+* [git-absorb](https://github.com/tummychow/git-absorb) - automatic `git commit --fixup`
+* [git-cliff](https://github.com/orhun/git-cliff) - changelog generator
+* [git-extras](https://github.com/tj/git-extras) - miscellaneous git utilities
+* [git-imerge](https://github.com/mhagger/git-imerge) - incremental merge for git
+* [git-town](https://www.git-town.com) - high level CLI for git
+* [gitql](https://github.com/filhodanuvem/gitql) - query git repos with SQL commands
+* [gitui](https://github.com/extrawurst/gitui) - terminal UI for git written in rust
+* [go-ghq](https://github.com/x-motemen/ghq) - clone Github repositories
+* [kickstart](https://github.com/Keats/kickstart) - templates for starting git repository
+* [lazygit](https://github.com/jesseduffield/lazygit) - terminal UI for git
+* [lefthook](https://github.com/evilmartians/lefthook) - git hooks manager
+* [prr](https://github.com/danobi/prr) - code review for GitHub
+* [reposurgeon](http://www.catb.org/~esr/reposurgeon/) - make complex changes to git repositories
+* [spr](https://github.com/ejoffe/spr) - stacked pull requests for GitHub
+* [stgit](https://stacked-git.github.io) - manage git commits as stacks of patches
+* [tig](https://jonas.github.io/tig/) - ncurses interface for git
 
 ### Go tools
 Miscellaneous tools for Go
