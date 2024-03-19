@@ -42,7 +42,7 @@ Tools to rename large numbers of files programmatically
 ### Build tools
 Tools to help build software packages
 * [alex](https://github.com/haskell/alex) - Parser written in and used by Haskell
-* ant
+* [ant](https://ant.apache.org) - Java build tool
 * [autoconf](https://www.gnu.org/software/autoconf/) - generate `configure` script from `configure.ac` - part of autotools
 * [autogen](https://autogen.sourceforge.net) - template processor
 * [automake](https://www.gnu.org/software/automake/) - generate `Makefile.in` template from `Makefile.am` - part of autotools
@@ -50,24 +50,25 @@ Tools to help build software packages
 * [bison](https://www.gnu.org/software/bison/) - classic parser
 * [cake](https://cakebuild.net) - .NET build tool
 * [cmake](https://cmake.org) - modern C/C++ build tool
+* [coursier](https://get-coursier.io) - Scala dependency manager
 * [dune](https://dune.build) - OCaml build tool
 * [fake](https://fake.build) - F# build tool
 * [flex](https://github.com/westes/flex) - classic lexer
 * [happy](https://github.com/haskell/happy) - Parser written in and used by Haskell
-* ivy
+* [ivy](https://ant.apache.org/ivy/) - Java dependency manager
 * [libtool](https://www.gnu.org/software/libtool/) - tool to build shared libraries - part of autotools
 * [lld](https://lld.llvm.org) - LLVM linker
 * [m4](https://www.gnu.org/software/m4/) - classic macro processor
-* maven
+* [maven](https://maven.apache.org) - JDK build tool
 * [meson](https://mesonbuild.com) - modern build system for many languages
-* mill
+* [mill](https://mill-build.com/mill/Intro_to_Mill.html) - Scala build tool
 * [mx](https://github.com/graalvm/mx) - GraalVM build tool
 * [ninja](https://ninja-build.org) - modern alternative to make
 * [nuke](https://nuke.build) - .NET build tool
 * [paket](https://fsprojects.github.io/Paket/) - .NET dependency manager
 * [patchelf](https://github.com/NixOS/patchelf) - patch RPATH and dynamic linker of ELF files
 * [pkg-config](https://www.freedesktop.org/wiki/Software/pkg-config/) - tool to find compiler flags
-* sbt
+* [sbt](https://www.scala-sbt.org) - Scala build tool
 * [shake](https://shakebuild.com) - modern alternative to make for Haskell
 
 ### Calculators
@@ -80,45 +81,44 @@ Tools for numerical calculations on the command line
 ### Code formatters
 Tools to automatically format code following specific language standards
 * [autopep8](https://pypi.org/project/autopep8/) - automatically format Python code to follow PEP 8 style guide
-* black - strict code formatter for Python
-* cabal-fmt - format .cabal files
-* cbfmt - format codeblocks in Markdown
-* comby
-* dfmt - format D
-* docformatter - format Python docstrings
-* dotnet-format - format .NET languages
-* dprint - multi-language formatter
-* eradicate - remove commented out code
-* fantomas - format F# code
-* fastmod - large scale code refactoring
-* fprettify - Fortran prettifier
-* gersemi - Cmake formatter
-* godoctor - Go refactoring tool
-* go-shfmt - Shell script formatter
-* gofumpt - Go formatter
-* google-java-format - Java formatter
-* goosebib - BibTeX formatter
-* isort - Sort Python imports
-* luaformatter - Lua formatter
-* mdformat - Markdown formatter
-* [ocdc]()
-* prettierd - Multi-language prettier
-* pyink - Python formatter 
-* remark-cli- Markdown formatter
-* rubyfmt - Ruby formatter
-* rufo
-* scalafmt - Scala formatter
-* scalariform - Scala formatter
-* sh/gosh
-* stylish-haskell
-* stylua
-* tidy-html5
-* uncrusfity - Beautify C++ code
-* usort - Python import sorter
-* xmlformatter
-* yamlfmt
-* yapf - Yet another python formatter
-* zprint - Clojure formatter
+* [black](https://github.com/psf/black) - strict code formatter for Python
+* [cabal-fmt](https://github.com/phadej/cabal-fmt) - format .cabal files
+* [cbfmt](https://github.com/lukas-reineke/cbfmt) - format codeblocks in Markdown
+* [comby](https://github.com/comby-tools/comby) - code refactoring tool
+* [dfmt](https://github.com/dlang-community/dfmt) - format D
+* [docformatter](https://pypi.org/project/docformatter/) - format Python docstrings
+* [dotnet-format](https://github.com/dotnet/format) - format .NET languages
+* [dprint](https://dprint.dev) - multi-language formatter
+* [eradicate](https://pypi.org/project/eradicate/) - remove commented out code from Python
+* [fantomas](https://fsprojects.github.io/fantomas/) - format F# code
+* [fastmod](https://github.com/facebookincubator/fastmod) - large scale code refactoring
+* [fprettify](https://pypi.org/project/fprettify/) - Fortran prettifier
+* [gersemi](https://pypi.org/project/gersemi/) - Cmake formatter
+* [godoctor](https://github.com/godoctor/godoctor) - Go refactoring tool
+* [go-shfmt](https://github.com/mvdan/sh) - Shell script formatter
+* [gofumpt](https://github.com/mvdan/gofumpt) - Go formatter
+* [google-java-format](https://github.com/google/google-java-format) - Java formatter
+* [goosebib](https://github.com/tdegeus/GooseBib) - BibTeX formatter
+* [isort](https://pypi.org/project/isort/) - Sort Python imports
+* [luaformatter](https://github.com/Koihik/LuaFormatter) - Lua formatter
+* [mdformat](https://mdformat.readthedocs.io/en/stable/) - Markdown formatter
+* [ocdc](https://github.com/mdwint/ocdc) - changelog formatter
+* [prettierd](https://github.com/fsouza/prettierd) - Multi-language prettier
+* [pyink](https://github.com/google/pyink) - Python formatter 
+* [remark-cli](https://github.com/remarkjs/remark/blob/main/packages/remark-cli/readme.md) - Markdown formatter
+* [rubyfmt](https://github.com/fables-tales/rubyfmt) - Ruby formatter
+* [rufo](https://github.com/ruby-formatter/rufo) - Ruby formatter
+* [scalafmt](https://scalameta.org/scalafmt/) - Scala formatter
+* [scalariform](https://github.com/scala-ide/scalariform) - Scala formatter
+* [stylish-haskell](https://github.com/haskell/stylish-haskell) - Haskell formatter
+* [stylua](https://github.com/JohnnyMorganz/StyLua) - Lua formatter
+* [tidy-html5](http://www.html-tidy.org) - HTML formatter
+* [uncrusfity](https://github.com/uncrustify/uncrustify) - Beautify C++ code
+* [usort](https://pypi.org/project/usort/) - Python import sorter
+* [xmlformatter] - XML formatter
+* [yamlfmt](https://pypi.org/project/xmlformatter/) - YAML formatter
+* [yapf](https://pypi.org/project/yapf/) - Yet another python formatter
+* [zprint](https://github.com/kkinnear/zprint) - Clojure formatter
 
 ### Compilers
 * clang - Clang C compiler
