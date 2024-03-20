@@ -515,36 +515,36 @@ Regular expressions are a powerful method to modify and filter text
 
 ### Remote access
 Tools to access remote servers
-* openssh
-* rospo
-* rsc-2fa
-* xauth
-* xclip
+* [openssh](https://www.openssh.com) - SSH client and server
+* [rospo](https://github.com/ferama/rospo) - persistent SSH tunnels
+* [rsc-2fa](https://github.com/rsc/2fa) - two-factor authentication on the command line
+* [xauth](https://www.x.org/archive/X11R6.8.1/doc/xauth.1.html) - manage X server authorization
+* [xclip](https://github.com/astrand/xclip) - command line interface to X11 clipboard
 
 ### REPL
 Tools that provide a read-eval-print-loop to interactive evaluate code
-* ammonite - Scala REPL
-* dotnet-repl
-* ipython
-* ptpython
-* pry
+* [ammonite](https://ammonite.io) - Scala REPL
+* [dotnet-repl](https://github.com/jonsequitur/dotnet-repl) - REPL for .NET languages
+* [ipython](https://ipython.org) - Python REPL
+* [ptpython](https://github.com/prompt-toolkit/ptpython) - Python REPL
+* [pry](https://github.com/pry/pry) - Ruby REPL that is an alternative to IRB
 
 ### Shells
 A shell is an interactive environment in which the user can call other executables, in some cases piping together the output of one tool to the input of another, or saving the output to a file
-* bash - The default shell on many Linux distributions and formerly macOS
-* elvish
-* fish - A "friendly interactive shell" with many nice features that is less compatible with bash
-* murex
-* nsh
-* nushell
-* oh-my-posh - fancy shell configuration
-* oil
-* pwsh (Powershell) - The new shell for Windows (yes it does run on Linux and macOS now)
-* sheldon - shell plugin manager
-* shelltestrunner
-* starship
-* xonsh
-* zsh - The default shell for this configuration and the default on macOS
+* [bash](https://www.gnu.org/software/bash/) - the default shell on many Linux distributions and formerly macOS
+* [elvish](https://github.com/elves/elvish) - powerful scripting language and shell
+* [fish](https://github.com/fish-shell/fish-shell) - A "friendly interactive shell" with many nice features, not POSIX compatible
+* [murex](https://murex.rocks) - intuitive, type shell
+* [nsh](https://github.com/nuta/nsh) - fish-like shell that is POSIX compatible
+* [nushell](https://www.nushell.sh) - new type of shell inspired by powershell
+* [oh-my-posh](https://github.com/JanDeDobbeleer/oh-my-posh) - customizable shell prompt
+* [oil](https://www.oilshell.org) - new shell that retains bash compatibility
+* [pwsh](https://github.com/PowerShell/PowerShell) (Powershell) - The new shell for Windows (also supports Linux and macOS)
+* [sheldon](https://github.com/rossmacarthur/sheldon) - shell plugin manager
+* [shelltestrunner](https://github.com/simonmichael/shelltestrunner) - testing tool for shell scripts
+* [starship](https://github.com/starship/starship) - customizable shell prompt
+* [xonsh](https://xon.sh) - Python-powered shell
+* [zsh](https://www.zsh.org) - The default shell for this configuration and the default on macOS
 
 ### Stream editors
 * sad - Go rewrite of sed
