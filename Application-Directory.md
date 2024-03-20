@@ -81,9 +81,11 @@ Tools for numerical calculations on the command line
 ### Code formatters
 Tools to automatically format code following specific language standards
 * [autopep8](https://pypi.org/project/autopep8/) - automatically format Python code to follow PEP 8 style guide
+* [beautysh](https://pypi.org/project/beautysh/) - Bash script beautifier
 * [black](https://github.com/psf/black) - strict code formatter for Python
 * [cabal-fmt](https://github.com/phadej/cabal-fmt) - format .cabal files
 * [cbfmt](https://github.com/lukas-reineke/cbfmt) - format codeblocks in Markdown
+* [cljstyle](https://github.com/greglook/cljstyle) - Clojure formatter 
 * [comby](https://github.com/comby-tools/comby) - code refactoring tool
 * [dfmt](https://github.com/dlang-community/dfmt) - format D
 * [docformatter](https://pypi.org/project/docformatter/) - format Python docstrings
@@ -92,6 +94,7 @@ Tools to automatically format code following specific language standards
 * [eradicate](https://pypi.org/project/eradicate/) - remove commented out code from Python
 * [fantomas](https://fsprojects.github.io/fantomas/) - format F# code
 * [fastmod](https://github.com/facebookincubator/fastmod) - large scale code refactoring
+* [fixjson](https://github.com/rhysd/fixjson) - JSON fixer and formatter
 * [fprettify](https://pypi.org/project/fprettify/) - Fortran prettifier
 * [gersemi](https://pypi.org/project/gersemi/) - Cmake formatter
 * [godoctor](https://github.com/godoctor/godoctor) - Go refactoring tool
@@ -107,6 +110,8 @@ Tools to automatically format code following specific language standards
 * [luaformatter](https://github.com/Koihik/LuaFormatter) - Lua formatter
 * [mdformat](https://mdformat.readthedocs.io/en/stable/) - Markdown formatter
 * [ocdc](https://github.com/mdwint/ocdc) - changelog formatter
+* [perl-app-perlimports](https://metacpan.org/dist/App-perlimports/view/script/perlimports) - Clean up Perl imports
+* [perl-tidy](https://metacpan.org/pod/Perl::Tidy) - Perl formatter
 * [prettierd](https://github.com/fsouza/prettierd) - Multi-language prettier
 * [pyink](https://github.com/google/pyink) - Python formatter 
 * [remark-cli](https://github.com/remarkjs/remark/blob/main/packages/remark-cli/readme.md) - Markdown formatter
@@ -114,6 +119,7 @@ Tools to automatically format code following specific language standards
 * [rufo](https://github.com/ruby-formatter/rufo) - Ruby formatter
 * [scalafmt](https://scalameta.org/scalafmt/) - Scala formatter
 * [scalariform](https://github.com/scala-ide/scalariform) - Scala formatter
+* [shellharden](https://github.com/anordal/shellharden)
 * [stylish-haskell](https://github.com/haskell/stylish-haskell) - Haskell formatter
 * [stylua](https://github.com/JohnnyMorganz/StyLua) - Lua formatter
 * [tidy-html5](http://www.html-tidy.org) - HTML formatter
@@ -299,126 +305,117 @@ Tools to manage shell history
 * [mcfly](https://github.com/cantino/mcfly) - shell history search
 
 ### Language runtimes
-* clojure - Common Lisp derivative that runs on JVM
-* dotnet-script - Use C# as a scripting language
-* erg
-* erubis
-* gawk - classic scripting language for tabular data
-* goawk
-* groovy 
-* guile
-* lua
-* nodejs
-* perl
-* python
-* ruby
-* scala
+Implementations of interpreted and byte compiled languages
+* [clojure](https://clojure.org) - Common Lisp derivative that runs on JVM
+* [dotnet-script](https://github.com/dotnet-script/dotnet-script) - Use C# as a scripting language
+* [erg](https://erg-lang.org) - Statically typed Python derivative
+* [erubis](https://github.com/kwatch/erubis) - eRuby implementation
+* [groovy](https://groovy-lang.org) - optionally typed dynamic language running on JVM
+* [guile](https://www.gnu.org/software/guile/) - GNU Scheme implementation
+* [lua](https://www.lua.org) - high level language popular for embedded scripting
+* [nodejs](https://nodejs.org) - cross-platform JavaScript runtime often used for standalone tools
+* [perl](https://www.perl.org) - classic high scripting language
+* [python](https://www.python.org) - high level language popular for data science and general purpose programming
+* [ruby](https://www.ruby-lang.org/en/) - dynamic high level programming language
+* [scala](https://www.scala-lang.org) - strongly typed functional programming language that runs on the JVM
 
 ### Language servers and completion engines
-Language servers are a relatively new class of tools that implement the Language Server Protocol for providing completion and linting suggestions to text editors and IDEs.
-* autotools-language-server - Autotools files (configure.ac, Makefile.am etc.)
-* awk-language-server - Awk scripts
-* azure-pipelines-language-server - Azure pipelines YAML files
-* bash-language-server - Bash scripts
-* clojure-lsp - Clojure
-* cmake-language-server - Cmake
-* compose-language-service - Docker compose
-* dcd - D completion
-* diagnostic-languageserver
-* digestif - TeX languages
-* dockerfile-language-server-nodejs - Dockerfiles
-* dot-language-server
-* efm-langserver
-* fortls - Fortran
-* fortran-language-server - Fortran
-* fsautocomplete - F#
-* golangci-liht-langserver - Go
-* gopls - Go
-* groovy-language-server - Groovy
-* haskell-language-server - Haskell
-* jdtls - Java
-* jedi-language-server - Python
-* jq-lsp - jq
-* lemminx - XML
-* ltex-ls - LaTeX language server
-* lua-language-server - Lua
-* luau-lsp - Luau
-* marksman - Markdown
-* neocmakelsp - Cmake language server
-* omnisharp-roslyn - C# language server
-* perl-navigator (not installed by default)
-* perl-pls
-* prosemd-lsp - Markdown prose
-* pylyzer
-* python-lsp-server-base
-* remark-language-server
-* ruby-lsp
-* ruff-lsp - Python
-* serve-d - D
-* sql-language-server - SQL
-* solargraph - Ruby 
-* terraform-ls - Terraform
-* texlab
-* vim-language-server
-* vscode-json-languageserver
-* yaml-language-server
+Language servers are a relatively new class of tools that implement the Language Server Protocol for providing completion and linting suggestions to text editors and IDEs.  Users usually will not directly invoke a language server - instead it will be called by a text editor or IDE.
+* [autotools-language-server](https://github.com/Freed-Wu/autotools-language-server) - Language server for autotools files (configure.ac, Makefile.am etc.)
+* [awk-language-server](https://github.com/Beaglefoot/awk-language-server) - Awk language server
+* [azure-pipelines-language-server](https://github.com/microsoft/azure-pipelines-language-server/tree/main) - Language server for Azure pipelines YAML files
+* [bash-language-server](https://github.com/bash-lsp/bash-language-server) - Bash language server
+* [clojure-lsp](https://clojure-lsp.io) - Clojure language server
+* [cmake-language-server](https://github.com/regen100/cmake-language-server) - Cmake language server
+* [compose-language-service](https://github.com/microsoft/compose-language-service) - Language server for Docker Compose documents
+* [dcd](https://github.com/dlang-community/DCD) - D completion daemon
+* [diagnostic-languageserver](https://github.com/iamcco/diagnostic-languageserver) - genetic language server for diagnostic warnings
+* [digestif](https://github.com/astoff/digestif) - Language server for TeX languages
+* [dockerfile-language-server-nodejs](https://github.com/rcjsuen/dockerfile-language-server) - Language server for Dockerfiles
+* [dot-language-server](https://github.com/nikeee/dot-language-server) - DOT/Graphviz language server
+* [efm-langserver](https://github.com/mattn/efm-langserver) - General purpose language server
+* [fortls](https://github.com/fortran-lang/fortls) - Fortran language server
+* [fortran-language-server](https://github.com/hansec/fortran-language-server) - Fortran language server
+* [fsautocomplete](https://github.com/fsharp/FsAutoComplete) - F# language server
+* [golangci-liht-langserver](https://github.com/nametake/golangci-lint-langserver) - Golangci-lint language server
+* [gopls](https://github.com/golang/tools/tree/master/gopls) - Go language server
+* [groovy-language-server](https://github.com/GroovyLanguageServer/groovy-language-server) - Groovy language server
+* [haskell-language-server](https://github.com/haskell/haskell-language-server) - Haskell language server
+* [jdtls](https://github.com/eclipse-jdtls/eclipse.jdt.ls) - Java language server
+* [jedi-language-server](https://github.com/pappasam/jedi-language-server) - Python Jedi language server
+* [jq-lsp](https://github.com/wader/jq-lsp) - jq language server
+* [lemminx](https://github.com/eclipse/lemminx) - XML language server
+* [ltex-ls](https://github.com/valentjn/ltex-ls) - LaTeX language server
+* [lua-language-server](https://github.com/LuaLS/lua-language-server) - Lua language server
+* [luau-lsp](https://github.com/JohnnyMorganz/luau-lsp) - Luau language server
+* [marksman](https://github.com/artempyanykh/marksman) - Markdown language server
+* [neocmakelsp](https://github.com/Decodetalkers/neocmakelsp) - Cmake language server
+* [omnisharp-roslyn](https://github.com/OmniSharp/omnisharp-roslyn) - C# language server
+* [perl-navigator](https://github.com/bscan/PerlNavigator) - Perl language server
+* [perl-pls](https://github.com/FractalBoy/perl-language-server) - Perl language server
+* [prosemd-lsp](https://github.com/kitten/prosemd-lsp) - Markdown prose language server
+* [pylyzer](https://github.com/mtshiba/pylyzer) - Python language server
+* [python-lsp-server-base](https://github.com/palantir/python-language-server) - Python language server
+* [remark-language-server](https://github.com/remarkjs/remark-language-server) - remark-cli language server
+* [ruby-lsp](https://github.com/Shopify/ruby-lsp) - Ruby language server
+* [ruff-lsp](https://github.com/astral-sh/ruff-lsp) - Ruff language server
+* [serve-d](https://github.com/Pure-D/serve-d) - D language server
+* [sql-language-server](https://github.com/joe-re/sql-language-server) - SQL language server
+* [solargraph](https://solargraph.org) - Ruby language server 
+* [terraform-ls](https://github.com/hashicorp/terraform-ls) - Terraform language server
+* [texlab](https://github.com/latex-lsp/texlab) - LaTeX language server
+* [vim-language-server](https://github.com/iamcco/vim-language-server) - VimScript language server
+* [vscode-json-languageservice](https://github.com/microsoft/vscode-json-languageservice) - JSON language server
+* [yaml-language-server](https://github.com/redhat-developer/yaml-language-server) - YAML language server
 
 ### Linters
 Linters make suggested changes to code based on style and best practices guidelines 
-* actionlint
-* bandit - Identifies common security issues in Python code
-* beautysh - Bash script beautifier
-* bibclean - syntax checking and pretty printing of BibTeX citation files
-* checkmake - Makefile linter
-* checkstyle 
-* cljstyle - Clojure linter 
-* codespell - find spelling errors in code
-* commitlint - syntax checking for git commits
-* cppcheck
-* cpplint - C++ linter
-* fixjson - JSON linter
-* flake8 - Python style linter
-* gitlint-core
-* golangci-lint - Go linter
-* hadolint - Dockerfile linter
-* hlint - Haskell linter
-* jsonlint - JSON linter
-* markdownlint-cli2 - Markdown linter
-* mypy - static type checker for Python
-* npm-groovy-lint - Groovy linter
-* perl-app-perlimports
-* perl-tidy
-* pmd
-* proselint
-* pycodestyle
-* pydocstyle
-* pyflyby
-* pyright
-* radon - code metrics for Python
-* revive - Go linter
-* rubocop
-* ruff - Python linter
-* selene - Lua linter
-* shellcheck
-* shellharden
-* spectral-cli - JSON and YAML linter
-* standardrb - Ruby linter
-* staticcheck - Go linter
-* steep - Ruby type checker
-* syntrax_tree
-* textidote
-* textlint - Linter for prose
-* typos-cli - Linter for prose typos
-* vale - Linter for prose
-* vim-vint - Vimscript linter
-* vulture - Identify dead code in Python
-* yamllint
+* [actionlint](https://github.com/rhysd/actionlint) - static checker for GitHub Actions
+* [bandit](https://pypi.org/project/bandit/) - identifies common security issues in Python code
+* [bibclean](https://ftp.math.utah.edu/pub/bibclean/) - syntax checking and pretty printing of BibTeX citation files
+* [checkmake](https://github.com/mrtazz/checkmake) - Makefile linter
+* [checkstyle](https://checkstyle.sourceforge.io) - Java style checker
+* [codespell](https://github.com/codespell-project/codespell) - find spelling errors in code
+* [commitlint](https://github.com/conventional-changelog/commitlint) - syntax checking for git commits
+* [cppcheck](https://cppcheck.sourceforge.io) - static analysis tool for C++
+* [cpplint](https://github.com/cpplint/cpplint) - static code checker for C++
+* [flake8](https://flake8.pycqa.org/en/latest/) - Python style linter
+* [gitlint-core](https://github.com/jorisroovers/gitlint) - linter for git commit messages
+* [golangci-lint](https://github.com/golangci/golangci-lint) - Go linter
+* [hadolint](https://github.com/hadolint/hadolint) - Dockerfile linter
+* [hlint](https://github.com/ndmitchell/hlint) - Haskell linter
+* [jsonlint](https://github.com/zaach/jsonlint) - JSON linter
+* [markdownlint-cli2](https://github.com/DavidAnson/markdownlint-cli2) - Markdown linter
+* [mypy](https://www.mypy-lang.org) - static type checker for Python
+* [npm-groovy-lint](https://github.com/nvuillam/npm-groovy-lint) - Groovy linter
+* [pmd](https://github.com/pmd/pmd) - multilanguage static code analyzer
+* [proselint](https://github.com/amperser/proselint) - linter for prose
+* [pycodestyle](https://pypi.org/project/pycodestyle/) - Python style checker
+* [pydocstyle](https://pypi.org/project/pydocstyle/) - static analysis tool for Python docstrings
+* [pyright](https://github.com/microsoft/pyright) - static type checker for Python
+* [revive](https://github.com/mgechev/revive) - Go linter
+* [rubocop](https://github.com/rubocop/rubocop/) - Ruby static code analyzer and formatter
+* [ruff](https://docs.astral.sh/ruff/) - Python linter and formatter
+* [selene](https://github.com/Kampfkarren/selene) - Lua linter
+* [shellcheck](https://github.com/koalaman/shellcheck) - Static analysis tool for shell scripts
+* [spectral-cli](https://github.com/stoplightio/spectral) - JSON and YAML linter
+* [standardrb](https://github.com/standardrb/standard) - Ruby linter
+* [staticcheck](https://staticcheck.io) - Go linter
+* [steep](https://github.com/soutaro/steep) - Ruby type checker
+* [textidote](https://github.com/sylvainhalle/textidote) - Prose style checking in LaTeX
+* [textlint](https://github.com/textlint/textlint) - Linter for prose
+* [typos-cli](https://github.com/crate-ci/typos) - Linter for prose typos
+* [vale](https://vale.sh) - Linter for prose
+* [vim-vint](https://github.com/Vimjas/vint) - Vimscript linter
+* [vulture](https://pypi.org/project/vulture/) - Identify dead code in Python
+* [yamllint](https://github.com/adrienverge/yamllint) - YAML linter
 
 ### Logging tools
 * angle-grinder - manipulate log files
 * bartib - log run time of commands
 * fblog - log viewer
 * hyperfine - get run time of commands
+* [radon](https://pypi.org/project/radon/) - code metrics for Python
 * time
 
 ### Media tools
@@ -446,10 +443,12 @@ Linters make suggested changes to code based on style and best practices guideli
 * moreutils
 * patch - patch changes to code
 * perl-app-cope
+* [pyflyby](https://github.com/deshaw/pyflyby)
 * restic - backup tool
 * scala-cli
 * skhd
 * sttr
+* [syntrax_tree](https://github.com/ruby-syntax-tree/syntax_tree) - interact with Ruby syntax tree
 * tagref
 * terminal-notifier
 * the-way
@@ -562,6 +561,8 @@ Tools for working with tabular data
 * datamash
 * dsq
 * duckdb
+* [gawk](https://www.gnu.org/software/gawk/) - classic scripting language for tabular data
+* goawk
 * qsv
 * tsv-utils
 
