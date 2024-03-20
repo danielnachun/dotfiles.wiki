@@ -644,24 +644,25 @@ Tools to interactively select line from text input
 * [skim](https://github.com/lotabout/skim)
 
 ### Trash
-* rm-imporved
-* safe-rm
-* send2trash
-* trash-cli
+Trashing files is a safer, reverseible way to delete files than rm
+* [rm-imporved](https://github.com/nivekuil/rip) - safe alternative to rm
+* [safe-rm](https://launchpad.net/safe-rm) - safety tool to prevent accidental deletion of files
+* [send2trash](https://pypi.org/project/Send2Trash/) - send files to trash
+* [trash-cli](https://github.com/andreafrancia/trash-cli) - interface to freedesktop.org trash
 
 ### Version control systems (VCS)
 Version control systems are used to manage changes to codebases
-* breezy - Python 3 rewrite of the now unmaintained `bzr` client for Bazaar VCS
-* cvs
-* jj
-* mercurial
-* subversion
+* [breezy](https://launchpad.net/brz) - Python 3 rewrite of the now unmaintained `bzr` client for Bazaar VCS
+* [cvs](https://www.gnu.org/software/trans-coord/manual/cvs/cvs.html) - classic version control system
+* [jj](https://github.com/martinvonz/jj) - git-compatible VCS
+* [mercurial](https://www.mercurial-scm.org) - classic version control system
+* [subversion](https://subversion.apache.org) - classic version control system
 
 ### Virtualization
-* act - Run GitHub Actions locally
-* colima
-* lima
-* docker
-* docker-buildx
-* docker-credential-helper
-* podman-remote
+* [act](https://github.com/nektos/act) - Run GitHub Actions locally
+* [colima](https://github.com/abiosoft/colima) - easy Docker container runtimes (runs on lima)
+* [lima](https://github.com/lima-vm/lima) - Linux virtual machines for running containers
+* [docker](https://www.docker.com) - Container runtime engine
+* [docker-buildx](https://github.com/docker/buildx) - Docker CLI plugin for extended build capabilities
+* [docker-credential-helper](https://github.com/docker/docker-credential-helpers) - helpers for setting up Docker credentials
+* [podman-remote](https://podman.io) - macOS controller for podman container engine
