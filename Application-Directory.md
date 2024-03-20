@@ -411,23 +411,24 @@ Linters make suggested changes to code based on style and best practices guideli
 * [yamllint](https://github.com/adrienverge/yamllint) - YAML linter
 
 ### Logging tools
-* angle-grinder - manipulate log files
-* bartib - log run time of commands
-* fblog - log viewer
-* hyperfine - get run time of commands
+Tools for generate and manipulating logs
+* [angle-grinder](https://github.com/rcoh/angle-grinder) - manipulate log files
+* [bartib](https://github.com/nikolassv/bartib) - log run time of commands
+* [hyperfine](https://github.com/sharkdp/hyperfine) - get run time of commands
 * [radon](https://pypi.org/project/radon/) - code metrics for Python
-* time
+* [time](https://www.gnu.org/software/time/) - get run time of commands
 
 ### Media tools
-* djvulibre
-* ghostscript
-* imagemagick
-* pdf2svg
-* pdfcpu
-* qpdf
-* svg2pdf
-* tectonic
-* t-rec
+Tools to manipulate document, image, and video files
+* [djvulibre](https://djvu.sourceforge.net) - view and convert DjVu files
+* [ghostscript](https://www.ghostscript.com) - interpreter for PostScript and PDF files
+* [imagemagick](https://imagemagick.org/index.php) - software suite for editing and manipulating images
+* [pdf2svg](https://github.com/dawbarton/pdf2svg) - convert PDF to SVG files
+* [pdfcpu](https://pdfcpu.io) - PDF processor written in Go
+* [qpdf](https://qpdf.sourceforge.io) - PDF transformation tool
+* [svg2pdf](https://cairographics.org) - convert SVG to PDF
+* [tectonic](https://tectonic-typesetting.github.io/en-US/) - LaTeX engine written in Rust
+* [t-rec](https://github.com/sassman/t-rec-rs) - terminal recorder
 
 ### Miscellaneous
 * chars 
@@ -476,6 +477,7 @@ Tools for manipulating text in multiple formats
 * colortail - tail with colors
 * csview - viewer for CSV and TSV files
 * csvprintf - viewer for CSV and TSV files
+* [fblog](https://github.com/brocode/fblog) - log viewer
 * fx - JSON viewer
 * glow-md - Markdown viewer
 * jsonpp - JSON viewer
