@@ -235,6 +235,7 @@ Tools that trigger actions when a file is modified
 Tools to search for files
 * [findutils](https://www.gnu.org/software/findutils/) - classic `find` command
 * [fd-find](https://github.com/sharkdp/fd) - simple, fast and user-friendly alternative to 'find'
+* [fselect](https://github.com/jhspetersson/fselect) - find files with SQL-like queries
 
 ### File transfer and copying
 Tools for copying and transferring files locally and remotely
@@ -566,6 +567,7 @@ Tools to display information about OS and hardware
 
 ### Tabular data
 Tools for working with tabular data
+* [choose-rust](https://github.com/theryangeary/choose) - fast alternative to cut and awk
 * [datamash](https://www.gnu.org/software/datamash/) - perform numeric, textual and statistical operations on tabular data
 * [gawk](https://www.gnu.org/software/gawk/) - classic scripting language for tabular data
 * [goawk](https://github.com/benhoyt/goawk) - Go rewrite of gawk
@@ -634,13 +636,12 @@ Tools to extract data from text files of various formats
 * [yj](https://github.com/sclevine/yj) - convert between YAML, TOML, JSON and HCL
 
 ### Text selectors
-* choose-rust
-* fselect
-* fzf
-* fzy
-* heatseeker
-* pick
-* skim
+Tools to interactively select line from text input
+* [fzf](https://github.com/junegunn/fzf) - fuzzy finder
+* [fzy](https://github.com/jhawthorn/fzy) - fuzzy finder
+* [heatseeker](https://github.com/rschmitt/heatseeker) - fuzzy finder
+* [pick](https://github.com/wong2/pick) - ncurses-based selection list
+* [skim](https://github.com/lotabout/skim)
 
 ### Trash
 * rm-imporved
