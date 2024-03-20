@@ -469,24 +469,24 @@ Tools for building and installing software packages.  These are used to build so
 
 ### Pagers/viewers
 View text files of various formats
-* bat - Rust rewrite of cat
-* cat (in coreutils) - dump files to screen
-* ccat - Go rewrite of cat with colors
-* colortail - tail with colors
-* csview - viewer for CSV and TSV files
-* csvprintf - viewer for CSV and TSV files
+* [bat](https://github.com/sharkdp/bat) - Rust rewrite of cat
+* [cat](https://www.gnu.org/software/coreutils/manual/html_node/cat-invocation.html#cat-invocation) (in coreutils) - dump files to screen
+* [ccat](https://github.com/owenthereal/ccat) - Go rewrite of cat with colors
+* [colortail](https://github.com/joakim666/colortail) - tail with colors
+* [csview](https://github.com/wfxr/csview) - viewer for CSV and TSV files
+* [csvprintf](https://github.com/archiecobbs/csvprintf) - viewer for CSV and TSV files
 * [fblog](https://github.com/brocode/fblog) - log viewer
-* fx - JSON viewer
-* glow-md - Markdown viewer
-* jsonpp - JSON viewer
-* jless - JSON viewer
-* less - classic pager
-* mdcat - Markdown viewer\
-* moar
-* page
-* pspg
-* tv
-* viu
+* [fx](https://github.com/antonmedv/fx) - JSON viewer
+* [glow-md](https://github.com/charmbracelet/glow) - Markdown viewer
+* [jsonpp](https://github.com/jmhodges/jsonpp) - JSON viewer
+* [jless](https://github.com/PaulJuliusMartinez/jless) - JSON viewer
+* [less](https://www.greenwoodsoftware.com/less/) - classic pager
+* [mdcat](https://github.com/swsnr/mdcat) - Markdown viewer
+* [moar](https://github.com/walles/moar) - pager written in Go
+* [page](https://github.com/i60r/page) - use neovim as pager
+* [pspg](https://github.com/okbob/pspg) - pager for SQL and tabular data
+* [tv](https://github.com/alexhallam/tv) - cross platform tabular data viewer
+* [viu](https://github.com/atanunq/viu) - terminal image viewer
 
 ### Parallelization
 * mprocs
