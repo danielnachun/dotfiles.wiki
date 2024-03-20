@@ -1,1 +1,1 @@
-Why use X forward with SSH
+## Why use X forwarding with SSH
