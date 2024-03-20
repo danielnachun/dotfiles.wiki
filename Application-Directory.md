@@ -489,29 +489,29 @@ View text files of various formats
 * [viu](https://github.com/atanunq/viu) - terminal image viewer
 
 ### Parallelization
-* mprocs
-* parallel
-* pueue
-* rargs
-* rush
-* xargs (part of findutils)
+* [mprocs](https://github.com/pvolok/mprocs) - run multiple commands in parallel
+* [parallel](https://www.gnu.org/software/parallel/) - classic tool for running commands in parallel
+* [pueue](https://github.com/Nukesor/pueue) - process a queue of shell commands
+* [rargs](https://github.com/lotabout/rargs) - xargs + awk with pattern-matching support
+* [rush](https://github.com/shenwei356/rush) - cross platform tool for executing plans in parallel
+* [xargs](https://www.gnu.org/software/findutils/manual/html_node/find_html/xargs-options.html) (part of findutils) - run commands over a list, optionally in parallel
 
 ### Process monitors
 Process monitors help you to see what process are running and how many resources they are using
-* bottom
-* btop
-* gotop
-* htop
-* lsof
-* procps-ng
-* procs
-* smem
-* sysstat
+* [bottom](https://github.com/ClementTsang/bottom) - cross platform process monitor
+* [btop](https://github.com/aristocratos/btop) - resource monitor
+* [gotop](https://github.com/xxxserxxx/gotop) - graphical activity monitor
+* [htop](https://htop.dev) - interactive process viewer
+* [lsof](https://github.com/lsof-org/lsof) - list open files
+* [procps-ng](https://gitlab.com/procps-ng/procps) - utilities to monitor and manage processes
+* [procs](https://github.com/dalance/procs) - replacement for ps written in Rust
+* [smem](https://www.selenic.com/smem/) - memory usage reporting tool
+* [sysstat](https://github.com/sysstat/sysstat) - performance monitoring tools for Linux (Linux-only)
 
 ### Regular expression
 Regular expressions are a powerful method to modify and filter text
-* grex - tool to generate regular expressions
-* melody - language that compiles to regular expressions
+* [grex](https://github.com/pemistahl/grex) - tool to generate regular expressions
+* [melody](https://github.com/yoav-lavi/melody) - language that compiles to regular expressions
 
 ### Remote access
 Tools to access remote servers
