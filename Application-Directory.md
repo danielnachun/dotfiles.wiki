@@ -464,7 +464,7 @@ Miscellaneous tools for specific languages
 
 ### Package managers
 Tools for building and installing software packages.  These are used to build some conda packages, and are also needed for developing packages from source.
-* [cabal-install](https://www.haskell.org/cabal/ - Haskell package manager
+* [cabal-install](https://www.haskell.org/cabal/) - Haskell package manager
 * [conda-tree](https://github.com/conda-incubator/conda-tree) - show dependencies for conda package as a tree
 * [dub](https://github.com/dlang/dub) - D package manager
 * [mas](https://github.com/mas-cli/mas) - interface to macOS App Store (macOS only)
@@ -659,6 +659,7 @@ Version control systems are used to manage changes to codebases
 * [subversion](https://subversion.apache.org) - classic version control system
 
 ### Virtualization
+Virtual machines can be used to run other OSes inside a host machine, like Linux inside macOS and Windows.
 * [act](https://github.com/nektos/act) - Run GitHub Actions locally
 * [colima](https://github.com/abiosoft/colima) - easy Docker container runtimes (runs on lima)
 * [lima](https://github.com/lima-vm/lima) - Linux virtual machines for running containers
