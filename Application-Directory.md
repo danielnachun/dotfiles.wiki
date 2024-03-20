@@ -66,6 +66,7 @@ Tools to help build software packages
 * [ninja](https://ninja-build.org) - modern alternative to make
 * [nuke](https://nuke.build) - .NET build tool
 * [paket](https://fsprojects.github.io/Paket/) - .NET dependency manager
+* [patch](https://savannah.gnu.org/projects/patch/) - patch changes to code
 * [patchelf](https://github.com/NixOS/patchelf) - patch RPATH and dynamic linker of ELF files
 * [pkg-config](https://www.freedesktop.org/wiki/Software/pkg-config/) - tool to find compiler flags
 * [sbt](https://www.scala-sbt.org) - Scala build tool
@@ -108,6 +109,7 @@ Tools to automatically format code following specific language standards
 * [impl](https://github.com/josharian/impl) - generate stubs for Go interface
 * [isort](https://pypi.org/project/isort/) - Sort Python imports
 * [luaformatter](https://github.com/Koihik/LuaFormatter) - Lua formatter
+* [markdown-toc](https://github.com/jonschlinkert/markdown-toc) - generate table of contents for Markdown
 * [mdformat](https://mdformat.readthedocs.io/en/stable/) - Markdown formatter
 * [ocdc](https://github.com/mdwint/ocdc) - changelog formatter
 * [perl-app-perlimports](https://metacpan.org/dist/App-perlimports/view/script/perlimports) - Clean up Perl imports
@@ -430,47 +432,43 @@ Tools to manipulate document, image, and video files
 * [tectonic](https://tectonic-typesetting.github.io/en-US/) - LaTeX engine written in Rust
 * [t-rec](https://github.com/sassman/t-rec-rs) - terminal recorder
 
-### Miscellaneous
-* chars 
-* code-minimap
-* coreutils
-* file - identify filetypes
-* gum - design interactive shell scripts
-* hello
-* inetutils
-* licensor
-* markdown-toc - generate table of contents for Markdown
-* members - see members of a group
-* moreutils
-* patch - patch changes to code
-* perl-app-cope
-* [pyflyby](https://github.com/deshaw/pyflyby)
-* restic - backup tool
-* scala-cli
-* skhd
-* sttr
+### Language tools
+Miscellaneous tools for specific languages
+* [licensor](https://github.com/jpvillaisaza/licensor) - Haskell license helper
+* [pyflyby](https://github.com/deshaw/pyflyby) - Python development tools
 * [syntrax_tree](https://github.com/ruby-syntax-tree/syntax_tree) - interact with Ruby syntax tree
-* tagref
-* terminal-notifier
-* the-way
-* up
-* util-linux
-* which
-* yabai
+* [scala-cli](https://scala-cli.virtuslab.org) - general purpose CLI for Scala
+
+### Miscellaneous
+* [chars](https://github.com/boinkor-net/chars) - tool to display information about Unicode characters
+* [code-minimap](https://github.com/wfxr/code-minimap) - code minimap reader
+* [coreutils](https://www.gnu.org/software/coreutils/) - basic shell utilities
+* [file](https://darwinsys.com/file/) - identify filetypes
+* [gum](https://github.com/charmbracelet/gum) - design interactive shell scripts
+* [hello](https://www.gnu.org/software/hello/) - test program that prints "Hello, world!"
+* [inetutils](https://www.gnu.org/software/inetutils/) - basic network utilities
+* [members](https://packages.qa.debian.org/m/members.html) - see members of a group
+* [moreutils](https://joeyh.name/code/moreutils/) - miscellaneous UNIX utilities
+* [perl-app-cope](https://github.com/xvybihal/cope) - colorizer
+* [restic](https://restic.net) - backup tool
+* [skhd](https://github.com/koekeishiya/skhd) - hotkey daemon for macOS (macOS only)
+* [terminal-notifier](https://github.com/julienXX/terminal-notifier) - send notifications from terminal on macOS (macOS only)
+* [the-way](https://github.com/out-of-cheese-error/the-way) - snippers manager for terminal
+* [util-linux](https://github.com/util-linux/util-linux) - random collection of Linux utilities (also works on macOS) 
+* [which](https://savannah.gnu.org/projects/which) - utility to find path of an executable
+* [yabai](https://github.com/koekeishiya/yabai) - tiling window manager for macOS (macOS only)
 * [zoxide](https://github.com/ajeetdsouza/zoxide) - smarter cd command
 
-### Multi-format text manipulation
-Tools for manipulating text in multiple formats
-* dasel
-
 ### Package managers
-* cabal-install - Haskell package manager
-* conda-tree
-* dub - D package manager
-* mas - interface to macOS App Store (macOS only)
-* topgrade - upgrade multiple package managers
+Tools for building and installing software packages.  These are used to build some conda packages, and are also needed for developing packages from source.
+* [cabal-install](https://www.haskell.org/cabal/ - Haskell package manager
+* [conda-tree](https://github.com/conda-incubator/conda-tree) - show dependencies for conda package as a tree
+* [dub](https://github.com/dlang/dub) - D package manager
+* [mas](https://github.com/mas-cli/mas) - interface to macOS App Store (macOS only)
+* [topgrade](https://github.com/topgrade-rs/topgrade) - upgrade multiple package managers
 
 ### Pagers/viewers
+View text files of various formats
 * bat - Rust rewrite of cat
 * cat (in coreutils) - dump files to screen
 * ccat - Go rewrite of cat with colors
@@ -511,10 +509,12 @@ Process monitors help you to see what process are running and how many resources
 * sysstat
 
 ### Regular expression
+Regular expressions are a powerful method to modify and filter text
 * grex - tool to generate regular expressions
 * melody - language that compiles to regular expressions
 
 ### Remote access
+Tools to access remote servers
 * openssh
 * rospo
 * rsc-2fa
@@ -522,16 +522,16 @@ Process monitors help you to see what process are running and how many resources
 * xclip
 
 ### REPL
+Tools that provide a read-eval-print-loop to interactive evaluate code
 * ammonite - Scala REPL
 * dotnet-repl
 * ipython
 * ptpython
 * pry
 
-
 ### Shells
 A shell is an interactive environment in which the user can call other executables, in some cases piping together the output of one tool to the input of another, or saving the output to a file
-* bash - The default shell on many Linux distributions and formerly macOS - this just provides the latest version in case the host copy is too old
+* bash - The default shell on many Linux distributions and formerly macOS
 * elvish
 * fish - A "friendly interactive shell" with many nice features that is less compatible with bash
 * murex
@@ -547,10 +547,12 @@ A shell is an interactive environment in which the user can call other executabl
 * zsh - The default shell for this configuration and the default on macOS
 
 ### Stream editors
-* sad
-* sd
-* sed
-* ssed
+* sad - Go rewrite of sed
+* sd - Rust rewrite of sed
+* sed - classic string editor
+* ssed - sed with extra features
+* [sttr](https://github.com/abhimanyu003/sttr) - app to perform various operations on strings
+* up
 
 ### System information
 * macchina
@@ -570,6 +572,7 @@ Tools for working with tabular data
 
 ### Tags
 * global
+* tagref - add custom tags to code
 * ttags - generate ctags with Tree Sitter
 * universal-ctags
 
@@ -602,6 +605,7 @@ Tools for working with tabular data
 * the_silver_searcher - code searching tool written in C
 
 ### Text querying
+* dasel
 * fq - jq for binary files
 * go-yq - query YAML
 * gojq - go reimplementation of jq
