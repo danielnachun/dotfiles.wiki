@@ -507,6 +507,7 @@ Process monitors help you to see what process are running and how many resources
 * [procs](https://github.com/dalance/procs) - replacement for ps written in Rust
 * [smem](https://www.selenic.com/smem/) - memory usage reporting tool
 * [sysstat](https://github.com/sysstat/sysstat) - performance monitoring tools for Linux (Linux-only)
+* [zenith](https://github.com/bvaisvil/zenith) - top/htop with charts
 
 ### Regular expression
 Regular expressions are a powerful method to modify and filter text
@@ -547,28 +548,31 @@ A shell is an interactive environment in which the user can call other executabl
 * [zsh](https://www.zsh.org) - The default shell for this configuration and the default on macOS
 
 ### Stream editors
-* sad - Go rewrite of sed
-* sd - Rust rewrite of sed
-* sed - classic string editor
-* ssed - sed with extra features
+Stream editors allow you to modify text piped into them from standard input
+* [sad](https://github.com/ms-jpq/sad) - Go rewrite of sed
+* [sd](https://github.com/chmln/sd) - Rust rewrite of sed
+* [sed](https://www.gnu.org/software/sed/) - classic string editor
+* [ssed](https://directory.fsf.org/wiki/Super-sed) - sed with extra features
 * [sttr](https://github.com/abhimanyu003/sttr) - app to perform various operations on strings
-* up
+* [up](https://github.com/akavel/up) - preview changes made in pipes
 
 ### System information
-* macchina
-* neofetch
-* zenith
+Tools to display information about OS and hardware
+* [macchina](https://github.com/Macchina-CLI/macchina) - system information tool focused on performance
+* [neofetch](https://github.com/dylanaraps/neofetch) - command line system information tool written in bash
 
 ### Tabular data
 Tools for working with tabular data
-* csvq
-* datamash
-* dsq
-* duckdb
+* [csvq](https://github.com/mithrandie/csvq) - SQL-like queries for tabular data
+* [datamash](https://www.gnu.org/software/datamash/) - perform numeric, textual and statistical operations on tabular data
+* [dsq](https://github.com/multiprocessio/dsq) - SQL-like queries for tabular data
+* [duckdb](https://github.com/duckdb/duckdb) - SQL-like queries for tabular data
 * [gawk](https://www.gnu.org/software/gawk/) - classic scripting language for tabular data
-* goawk
+* [goawk](https://github.com/benhoyt/goawk) - Go rewrite of gawk
+* [miller](https://github.com/johnkerl/miller) - manipulate tabular data
 * qsv
 * tsv-utils
+* tuc
 
 ### Tags
 * global
@@ -615,13 +619,11 @@ Tools for working with tabular data
 * jid - JSON incremental digger
 * jq - classic tool for querying JSON
 * jql
-* miller - manipulate tabular data
 * octosql
 * prql-compiler
 * pup - query HTML
 * taplo
 * teip
-* tuc
 * xmlformatter
 * xmlto
 * xq - XML and HTML querying
