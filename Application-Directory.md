@@ -364,6 +364,7 @@ Language servers are a relatively new class of tools that implement the Language
 * [serve-d](https://github.com/Pure-D/serve-d) - D language server
 * [sql-language-server](https://github.com/joe-re/sql-language-server) - SQL language server
 * [solargraph](https://solargraph.org) - Ruby language server 
+* [taplo](https://taplo.tamasfe.dev) - Language server and formatter for TOML
 * [terraform-ls](https://github.com/hashicorp/terraform-ls) - Terraform language server
 * [texlab](https://github.com/latex-lsp/texlab) - LaTeX language server
 * [vim-language-server](https://github.com/iamcco/vim-language-server) - VimScript language server
@@ -399,6 +400,7 @@ Linters make suggested changes to code based on style and best practices guideli
 * [rubocop](https://github.com/rubocop/rubocop/) - Ruby static code analyzer and formatter
 * [ruff](https://docs.astral.sh/ruff/) - Python linter and formatter
 * [selene](https://github.com/Kampfkarren/selene) - Lua linter
+* [semgrep](https://semgrep.dev) - static code analysis tool for multiple languages
 * [shellcheck](https://github.com/koalaman/shellcheck) - Static analysis tool for shell scripts
 * [spectral-cli](https://github.com/stoplightio/spectral) - JSON and YAML linter
 * [standardrb](https://github.com/standardrb/standard) - Ruby linter
@@ -554,6 +556,7 @@ Stream editors allow you to modify text piped into them from standard input
 * [sed](https://www.gnu.org/software/sed/) - classic string editor
 * [ssed](https://directory.fsf.org/wiki/Super-sed) - sed with extra features
 * [sttr](https://github.com/abhimanyu003/sttr) - app to perform various operations on strings
+* [teip](https://github.com/greymd/teip) - help sed edit files
 * [up](https://github.com/akavel/up) - preview changes made in pipes
 
 ### System information
@@ -563,71 +566,72 @@ Tools to display information about OS and hardware
 
 ### Tabular data
 Tools for working with tabular data
-* [csvq](https://github.com/mithrandie/csvq) - SQL-like queries for tabular data
 * [datamash](https://www.gnu.org/software/datamash/) - perform numeric, textual and statistical operations on tabular data
-* [dsq](https://github.com/multiprocessio/dsq) - SQL-like queries for tabular data
-* [duckdb](https://github.com/duckdb/duckdb) - SQL-like queries for tabular data
 * [gawk](https://www.gnu.org/software/gawk/) - classic scripting language for tabular data
 * [goawk](https://github.com/benhoyt/goawk) - Go rewrite of gawk
 * [miller](https://github.com/johnkerl/miller) - manipulate tabular data
-* qsv
-* tsv-utils
-* tuc
+* [qsv](https://github.com/jqnatividad/qsv) - manipulate tabular data
+* [tsv-utils](https://github.com/eBay/tsv-utils) - manipulate tabular data
+* [tuc](https://github.com/riquito/tuc) - select columns in tabular data
 
 ### Tags
-* global
-* tagref - add custom tags to code
-* ttags - generate ctags with Tree Sitter
-* universal-ctags
+Tags are used to mark locations of importance in code (functions, class definitions, etc.)
+* [global](https://www.gnu.org/software/global/) - code tagging system
+* [tagref](https://github.com/stepchowfun/tagref) - code tagging system
+* [ttags](https://github.com/npezza93/ttags) - generate ctags with Tree Sitter
+* [universal-ctags](https://github.com/universal-ctags/ctags) - maintained implementation of ctags, a classic tagging tool
 
 ### Terminal demultiplexer
-* tmux
-* tmuxinator
-* zellij
+Terminal demultiplexers allow you to split your terminal session into panes and windows and detach sessions.
+* [tmux](https://github.com/tmux/tmux) - highly configurable terminal demultiplexer
+* [tmuxinator](https://github.com/tmuxinator/tmuxinator) - manage complex tmux sessions easily
+* [zellij](https://github.com/zellij-org/zellij) - terminal demultiplexer with batteries included
 
 ### Text editors
-* amp
-* emacs
-* hexyl - hex editor
-* mico
-* neovim-remote - remote for neovim
-* nvim - ambitious fork of vim
-* vim - classic modal text editor
+Text editors are used to edit text files such as source code and configuration files
+* [amp](https://amp.rs) - complete text editor for your terminal
+* [emacs](https://www.gnu.org/software/emacs/) - highly customizable text editor
+* [hexyl](https://github.com/sharkdp/hexyl) - hex editor for editing binary files
+* [micro](https://micro-editor.github.io) - modern, intuitive terminal-based text editor
+* [neovim-remote](https://github.com/mhinz/neovim-remote) - control nvim externally
+* [nvim](https://github.com/neovim/neovim) - ambitious fork of vim
+* [vim](https://www.vim.org) - classic modal text editor
 
 ### Text filtering
-* ack - code searching tool written Perl
-* bingrep - grep for binary files written in rust
-* cgrep - code-aware grep tool written in Haskell
-* grep - classic text filtering tool
-* gron - grep for JSON
-* peco
-* percol
-* ripgrep - fast Rust rewrite of grep
-* ripgrep-all - ripgrep with additional features
-* semgrep
-* sift
-* the_silver_searcher - code searching tool written in C
+Tools to filter text files for strings or regular expressions
+* [ack](https://beyondgrep.com) - code searching tool written Perl
+* [bingrep](https://github.com/m4b/bingrep) - grep for binary files
+* [cgrep](http://awgn.github.io/cgrep/) - context-aware grep tool
+* [grep](https://www.gnu.org/software/grep/) - classic text filtering tool
+* [gron](https://github.com/tomnomnom/gron) - grep for JSON
+* [peco](https://github.com/peco/peco) - interactive filtering tool
+* [percol](https://github.com/mooz/percol) - interactive filtering tool
+* [ripgrep](https://github.com/BurntSushi/ripgrep) - fast Rust rewrite of grep
+* [ripgrep-all](https://github.com/phiresky/ripgrep-all) - ripgrep with additional features
+* [sift](https://github.com/svent/sift) - fast alternative to grep
+* [the_silver_searcher](https://github.com/ggreer/the_silver_searcher) - faster alternative to ack
 
 ### Text querying
-* dasel
-* fq - jq for binary files
-* go-yq - query YAML
-* gojq - go reimplementation of jq
-* htmlq - query HTML
-* ijq - interactive jq
-* jaq - go reimplementation of jq
-* jid - JSON incremental digger
-* jq - classic tool for querying JSON
-* jql
-* octosql
-* prql-compiler
-* pup - query HTML
-* taplo
-* teip
-* xmlformatter
-* xmlto
-* xq - XML and HTML querying
-* yj - convert between YAML, TOML, JSON and HCL
+Tools to extract data from text files of various formats
+* [csvq](https://github.com/mithrandie/csvq) - SQL-like queries for tabular data
+* [dasel](https://github.com/TomWright/dasel) - extract data from JSON, TOML, YAML, XML, CSV
+* [dsq](https://github.com/multiprocessio/dsq) - SQL-like queries for tabular data
+* [duckdb](https://github.com/duckdb/duckdb) - SQL-like queries for tabular data
+* [fq](https://github.com/wader/fq) - jq for binary files
+* [go-yq](https://github.com/mikefarah/yq) - query YAML
+* [gojq](https://github.com/itchyny/gojq) - go reimplementation of jq
+* [htmlq](https://github.com/mgdm/htmlq) - jq for HTML
+* [ijq](https://sr.ht/~gpanders/ijq/) - interactive jq
+* [jaq](https://github.com/01mf02/jaq) - Go reimplementation of jq
+* [jid](https://github.com/simeji/jid) - JSON incremental digger
+* [jq](https://jqlang.github.io/jq/) - classic tool for querying JSON
+* [jql](https://github.com/yamafaktory/jql) - JSON query 
+* [octosql](https://github.com/cube2222/octosql) - SQL-like queries for tabular data 
+* [prql-compiler](https://github.com/PRQL/prql) - modern SQL replacement
+* [pup](https://github.com/ericchiang/pup) - query HTML
+* [xmlto](https://pagure.io/xmlto/) - convert XML files to various formats
+* [xq](https://github.com/sibprogrammer/xq) - XML and HTML querying and formatting
+* [yj](https://github.com/sclevine/yj) - convert between YAML, TOML, JSON and HCL
 
 ### Text selectors
 * choose-rust
