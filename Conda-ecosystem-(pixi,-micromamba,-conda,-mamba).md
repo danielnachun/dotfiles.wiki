@@ -26,10 +26,10 @@ There are several concepts that are important to understanding how the Conda eco
 ## Installation
 Each of the package managers described above has one or more methods available to install them.  However, the configuration in this repository is only guaranteed to function properly if you use the instructions provided in the [README](https://github.com/danielnachun/dotfiles), which make sure that the proper Conda package manager is installed and configured correctly. 
 
-## Basic usage
-### pixi
+## pixi
 Pixi is the future of the Conda ecosystem and will eventually be the sole package manager used by this repository.  There are two ways to use pixi: global packages and lockfiles.
 
+### Global packages
 Global packages are packages with at least one executable in their `bin` folder that can be run from the command line.  Each global packages lives in its own environment, and `pixi` will create special wrapper scripts that you call instead of the original executable which activate the environment seamlessly.  This allows you to use these global packages as though they were not installed in an environment at all, avoiding the need for a base environment or to have to activate a specific environment.
 
 To install a global package, use this command
@@ -45,3 +45,36 @@ By default, pixi will install global package environments to `$HOME/.pixi/envs` 
 ```
 PIXI_HOME=SOME_FOLDER RATTER_CACHE_DIR=SOME_OTHER_FOLDER pixi global install PACKAGE_NAME
 ```
+If you receive an error a package could not be found:
+```
+Cannot solve the request because of: No candidates were found for PACKAGE_NAME *.
+```
+this is usually due to one of two issues:
+* You have misspelled the package name
+* The package is not available for the platform you are trying to install it on
+In the latter case, the best solution is to make a new Conda package for your platform!
+
+If you receive an error that an entrypoint could be found:
+```
+No executable entrypoint found in package PACKAGE_NAME, are you sure it exists?
+```
+this means the package you are trying to install does not have any executables in its `bin` folder.  This may be because the package is a library that does not provide any executables, or because the package was not built correctly and is missing its executables from the `bin` folder.  
+
+The solution to this problem varies depending on your intended use of the package.  If the package is truly just a library-only package, this means you would import it into a language like Python or R, or link to it in a language like C/C++ or Fortran, and you will need to add it to a lockfile or a micromamba environment.  If the package is supposed to provide executables, you may find that these are provided in a similarly named package, as it is common in conda-forge in particular to separate executables and libraries.  If the package was actually built incorrectly as described above, it would need be to rebuilt.
+
+### Lockfiles
+Lockfiles are modern take on environments heavily inspired by Cargo and the Rust ecosystem.  Rather than a globally visible environment like that provided by Conda-based package managers, pixi lockfiles are intended to be placed in the root directory of a source tree where the environment is relevant, although it still possible to access the environment while outside of this source tree.
+
+To create a lockfile, navigate to the folder where your environment will be needed, and initialize it:
+```
+pixi init .
+```
+You can then begin to add to packages:
+```
+pixi add PACKAGE_NAME
+```
+By default, the newest version of the package is chosen, but you can specify a different version:
+```
+pixi add PACKAGE_NAME=VERSION
+```
+
