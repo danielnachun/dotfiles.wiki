@@ -30,7 +30,18 @@ Each of the package managers described above has one or more methods available t
 ### pixi
 Pixi is the future of the Conda ecosystem and will eventually be the sole package manager used by this repository.  There are two ways to use pixi: global packages and lockfiles.
 
+Global packages are packages with at least one executable in their `bin` folder that can be run from the command line.  Each global packages lives in its own environment, and `pixi` will create special wrapper scripts that you call instead of the original executable which activate the environment seamlessly.  This allows you to use these global packages as though they were not installed in an environment at all, avoiding the need for a base environment or to have to activate a specific environment.
+
 To install a global package, use this command
 ```
 pixi global install PACKAGE_NAME
+```
+You can also install multiple packages at once by listing them
+```
+pixi global install PACKAGE1 PACKAGE2
+```
+
+By default, pixi will install global package environments to `$HOME/.pixi/envs` and the wrapper scripts to `$HOME/.pixi/bin` and uses `$XDG_CACHE_DIR/rattler` for the package cache.  `$XDG_CACHE_DIR` resolves to `$HOME/.cache` on Linux and `$HOME/Library/Caches` on macOS by default.  If you are operating in an environment such as an HPC cluster where home folder has limited space, you can install global packages in a different folder and also use a different cache by defining the `PIXI_HOME` and `RATTLER_CACHE_DIR` folders like so:
+```
+PIXI_HOME=SOME_FOLDER RATTER_CACHE_DIR=SOME_OTHER_FOLDER pixi global install PACKAGE_NAME
 ```
