@@ -100,4 +100,37 @@ This approach should be used sparingly as it somewhat defeats the purpose of `pi
 
 TODO: add more troubleshooting for lock files
 
+## Micromamba
 
+Micromamba is the latest in the line of traditional Conda package managers and provides many advantages over `conda` and `mamba`.  However, the approach taken by `pixi` of separating global individual packages from folder-specific environments is significantly easier to use and should be preferred whenever possible.  There are still a few niche use cases for micromamba:
+* Global environments that can be easily accessed from anywhere - currently the only use case supported by this repository is for a single R environment for all R packages.  This is only possible because of very strict policies by CRAN and Bioconductor that require all of their packages not to have dependency conflicts.
+* Installing packages that reply on post-link scripts to function - the lack of support for post-link scripts in `pixi` will hopefully be addressed in the future, negating this limitation
+* Installing packages where you need to override virtual packages - this issue has been raised on [GitHub](https://github.com/prefix-dev/pixi/issues/480) and will hopefully be fixed soon for pixi
+
+### Creating environments
+
+Micromamba does not require a base environment.  Do *not* create one or install anything in it.  Pixi global packages are your replacement for brittle base environments.  To create a new environment use:
+```
+micromamba create -n ENV_NAME PACKAGE1 PACKAGE2 ...
+```
+You do not need to specify all the packages right away - you can always add more later:
+```
+micromamba install -n ENV_NAME PACKAGE
+```  
+
+Like pixi lockfiles, micromamba environments can be run without activating them:
+```
+micromamba run -n ENV_NAME COMMAND
+```
+This is the preferred approach for using micromamba environments.  However for more complex interactive work or shell scripts, you may need to activate the environment:
+```
+micromamba activate ENV_NAME
+```
+and deactivate it:
+```
+micromamba deactivate
+```
+If you need to activate an environment in a shell script, add this line to the top:
+```
+. $HOME/micromamba/etc/profile.d/micromamba.sh
+```
