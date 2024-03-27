@@ -78,3 +78,26 @@ By default, the newest version of the package is chosen, but you can specify a d
 pixi add PACKAGE_NAME=VERSION
 ```
 
+To use the environment created by the lockfile, you should usually navigate the source tree where you want to use it.  Once in that directory, you can use 
+```
+pixi run COMMAND
+```
+to run any command in environment specified by the lockfile.  This is usually the most convenient way to use the environment, but if you need an interactive shell in the environment (similar to activating an environment with Conda package managers), you can use:
+```
+pixi shell
+```
+Unlike activating environments, `pixi shell` launches a new shell process.  This means that to "deactivate" the environment, you need to use `exit` to leave the new shell process.  This also means that this command is not suitable for use in non-interactive scripts.  For simple scripts which only need to run a few lines, you can just use `pixi run` as described above.  However, for long or complex scripts, at the top of your script, you can instead use
+```
+eval $(pixi shell-hook --shell SHELL)
+```
+where `SHELL` should usually be `bash` or `zsh`.  This is equivalent to activating an environment non-interactively with a Conda package manager.
+
+While you should usually navigate to the location of the lockfile to use its environment, all of the above commands also take the `--manifest-path` argument which allows you to point them to a `pixi.toml` located anywhere.  For example, for `pixi run`, use:
+```
+pixi run --manifest-path PATH_TO_MANIFEST/pixi.toml
+```
+This approach should be used sparingly as it somewhat defeats the purpose of `pixi`, which improves on the concept of environments by linking them specific folders rather than making them global.  It is much easier to keep track of what an environment is for when it is associated with a folder.
+
+TODO: add more troubleshooting for lock files
+
+
