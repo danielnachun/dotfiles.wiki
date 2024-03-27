@@ -40,6 +40,18 @@ You can also install multiple packages at once by listing them
 ```
 pixi global install PACKAGE1 PACKAGE2
 ```
+To remove a global package:
+```
+pixi global remove PACKAGE
+```
+To update all packages:
+```
+pixi global update-all PACKAGE
+```
+or update a specific package:
+```
+pixi global update PACKAGE
+```
 
 By default, pixi will install global package environments to `$HOME/.pixi/envs` and the wrapper scripts to `$HOME/.pixi/bin` and uses `$XDG_CACHE_DIR/rattler` for the package cache.  `$XDG_CACHE_DIR` resolves to `$HOME/.cache` on Linux and `$HOME/Library/Caches` on macOS by default.  If you are operating in an environment such as an HPC cluster where home folder has limited space, you can install global packages in a different folder and also use a different cache by defining the `PIXI_HOME` and `RATTLER_CACHE_DIR` folders like so:
 ```
@@ -107,7 +119,7 @@ Micromamba is the latest in the line of traditional Conda package managers and p
 * Installing packages that reply on post-link scripts to function - the lack of support for post-link scripts in `pixi` will hopefully be addressed in the future, negating this limitation
 * Installing packages where you need to override virtual packages - this issue has been raised on [GitHub](https://github.com/prefix-dev/pixi/issues/480) and will hopefully be fixed soon for pixi
 
-### Creating environments
+### Managing environments
 
 Micromamba does not require a base environment.  Do *not* create one or install anything in it.  Pixi global packages are your replacement for brittle base environments.  To create a new environment use:
 ```
@@ -133,4 +145,12 @@ micromamba deactivate
 If you need to activate an environment in a shell script, add this line to the top:
 ```
 . $HOME/micromamba/etc/profile.d/micromamba.sh
+```
+To delete an environment, first remove it:
+```
+micromamba remove -n ENV_NAME
+```
+You should also clean the package cache after removing the environment to remove unused packages:
+```
+micromamba clean -ay
 ```
