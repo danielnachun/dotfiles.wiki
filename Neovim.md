@@ -24,6 +24,19 @@ Neovim provides some safeguards to prevent you from quitting without saving.  If
 * `:w` - save your changes.
 * `:q` - quit vim.  You should instinctively use `:wq` in most cases to save your changes before quitting, but you may sometimes open a file without changing it, making `w` unnecessary. Even more rarely you may modify a file and not wish to save the changes.  In this case, you can use `:q!` - use this with caution!
 
+### Swap files
+Swap files are a safety measure for neovim to avoid the risk of losing changes to the file you are editing if the text editor is closed without saving changes.  As you make changes to the file you are editing, it is cached to a swap file.  When you save your file, the swap file replaces the original file.  If neovim is closed normally with no unsaved changes, the swap file is deleted.  If neovim finds a swap file corresponding to the file you are editing, it will ask you what you want to do:
+```
+[O]pen Read-Only, (E)dit anyway, (R)ecover, (D)elete it, (Q)uit, (A)bort
+```
+Quitting will close neovim immediately, and aborting will leave you in an empty file.  Opening read only will let you view the file without being able to change it, while editing it anyway will let you make changes.  Recovering from the swap file will load the swap file instead of the original file, while deleting the swap file will get rid of it immediately.
+
+What you should do depends on the several circumstances.  
+* If neovim says the swap file is newer than the original file, you should usually recover it so you can its state.  Once you have recovered it, you can save the changes to the original file.  Or you can quit without saving if you don't want to override the original file.
+* If neovim says the swap file is older than the original file, you should usually delete the swap file.
+
+You should avoid editing anyway as this will neither delete the swap file nor recover it.  Opening read only is useful to inspect the original file - it also will not resolve the swap file either way.
+
 ### Movement
 Neovim uses a set of keybindings for moving the cursor that are designed to maximize efficiency and minimize finger travel.  An important concept is that your fingers should return to the homekeys (IMAGE) after every movement.  This helps to explain the seeming arbitrary set of movement keys.
 * `h`,`j`,`k`,`l` - These keys move left, down, up, and right, respectively.  They are also the home keys for the right hand!
@@ -33,6 +46,9 @@ Neovim uses a set of keybindings for moving the cursor that are designed to maxi
 * `e`,`E` - These move one word to the right, putting the cursor at the end of the next word. `E` skips some characters that `e` does not, making movement faster but less precise.
 * `b`,`B` - These move one word to the left, putting the cursor at the beginning of the previous word. `B` skips some characters that `b` does not, making movement faster but less precise.
 * `{`,`}` - These move to the beginning and end of a code block.  Code blocks are language specific but often follow function/class definitions or white space.
+* `f`,`F` - These move the cursor to the next and previous instance, respectively of the character typed after them - i.e. `fa` will move to the next instance of `a`, and `Fa` will move to the previous instance of `a`.
+* `t`,`T` - These move the cursor to the character adjacent to the next and previous instance, respectively of the character typed after them - i.e. `ta` will move to the character before next instance of `a`, and `Ta` will move to the character after the previous instance of `a`. 
+* `gg`, `G` - These move to the beginning and end of the file.
 
 ### Deleting and replacing text
 Vim provides several keybindings for removing or replacing text.  Several of these keybindings are compositional, meaning that you combine the keybinding with a movement key.
