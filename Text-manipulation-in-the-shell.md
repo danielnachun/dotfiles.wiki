@@ -91,4 +91,60 @@ tr -s ' ' < FILE1
 ```
 This is especially useful for tabular files that have been "pretty printed" with an inconsistent number of spaces between each column!
 ### sed
-`sed` is a **s**tream **ed**itor designed to allow more complex replacements of text than `tr`.  Sed can use regular expression for matching the string of characters to replace - see the section of 
+`sed` is a **s**tream **ed**itor designed to allow more complex replacements of text than `tr`.  Sed can even use regular expressions for matching the string of characters to replace - see the [Regular Expressions](https://github.com/danielnachun/dotfiles/wiki/Regular-expressions) section of the wiki for more details on this.
+
+To replace (*s*ubstitute) one text string with another, you use the `s` command:
+```
+sed -e 's/STRING1/STRING2/' FILE1
+```
+`sed` also accept standard input:
+```
+echo ${VARIABLE} | sed -e 's/STRING1/STRING2/'
+``` 
+If you want to delete a search string entirely, simply replace it with nothing:
+```
+sed -e 's/STRING1//' FILE1
+```
+The `-e` tells `sed` to execute the command that follows.  You can have multiple commands in one line:
+```
+sed -e 's/STRING1/STRING2/' | sed -e 's/STRING3/STRING4/' FILE1
+```
+Note that commands for `sed` must be quoted.  Usually you will want to use single quotes so that your shell does not try to evaluate the command before sending to `sed`.  However you will need to use double quotes if you need to substitute shell variables into you `sed` command:
+```
+sed -e "s/STRING1/${VARIABLE}/" FILE1
+```
+Most examples you will see of substitution commands for `sed` use the `/` character to separate the search string and its replacement.  However, this can be a problem if either the search or query contain `/`, as is often the case for UNIX file paths.  There are two ways to handle this.  You can use a different separator, provided it does not occur in the search or replacement string:
+```
+sed -e 's?DIR1/PATH1?DIR2/PATH2?' FILE1
+sed -e 's|DIR1/PATH1|DIR2/PATH2|' FILE1
+```
+The `?` and `|` characters are often a good choice here because they rarely occur in file paths.
+
+You can also continue to use the `/` separator but instead use `\` to "escape" the `/` characters in the search and query strings, meaning `sed` will treat them as literal characters instead of separators:
+```
+sed -e 's/DIR1\/PATH1/DIR2\/PATH2/' FILE1
+```
+While this approach is valid, it can be very difficult to read!
+
+By default, `sed` only substitutes the **first** instance of the search string with its replacement.  If your file or standard input multiple instances of the search string and you want to replace all of them, you can add the `g` command after your substitution command to do a **g**lobal replacement:
+```
+sed -e 's/STRING1/STRING2/g' FILE1
+```
+There is not an easy way with `sed` to only replace specific instances of a string other than just the first one.  If you need to do this, you will have to use more advanced tools or manually edit the text.
+
+You can also delete the entire line that matches your query with `sed` using the `d` command:
+```
+sed -e '/STRING1/d' FILE1
+```
+
+The examples shown so far have use the `-e` command for cases where you want to send the standard output to a file or the standard input of another command through a pipe.  Sometimes you will want do an in-place substitution or deletion in a file without making a new one.  Use this with caution, as it is irreversible!  You can make a backup of the original file if you are unsure of your changes or if the file cannot be easily regenerated.
+
+To perform an in-place substitution without making a backup, use the `-i` with nothing else:
+```
+sed -i 's/STRING1/STRING2/g' FILE1
+```
+If you want to back up the original file, add a suffix after `-i` that `sed` will append to your backup:
+```
+sed -i.bak 's/STRING1/STRING2/g' FILE1
+```
+This will create `FILE1.bak` as a copy of the original before making any changes.  `.bak` is commonly used in examples, but the suffix can be any string that is valid for UNIX file names.
