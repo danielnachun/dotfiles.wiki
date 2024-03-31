@@ -1,5 +1,5 @@
 ## Why manipulate text in the shell?
-In data science, manipulating text files is a very frequent task that many beginners will attempt to do with a language like Python or R.  While most modern general purpose and scientific programming languages have excellent libraries for text manipulation, it is often faster and less memory intensive to do these manipulations from the shell with specialized programs.  This is consistent with the general Unix philosophy of "do one thing and do it well". This guide will demonstrate how to do some of the most basic text manipulation tasks from the shell.
+Manipulating text files is a very frequent task that many beginners will attempt to do with a language like Python or R.  While most modern general purpose and scientific programming languages have excellent libraries for text manipulation, it is often faster and less memory intensive to do these manipulations from the shell with specialized programs.  This is consistent with the general Unix philosophy of "do one thing and do it well". This guide will demonstrate how to do some of the most basic text manipulation tasks from the shell.
 
 ## Outputs and inputs
 In UNIX shells, all processes return several outputs and many accept input as well.  If not directed elsewhere, these outputs are simply printed to the screen for the user to see.  The "standard output" is normally the result of a successfully executed command, while the "standard error" is normally the output of a failed command, although not all programs follow this distinction consistently.  Most of the time, you will only be interested in redirecting standard output.  To redirect standard output to another process, use a **pipe**:
@@ -154,4 +154,40 @@ An additional use case for `sed` beyond substitution and deletion is extract spe
 sed 'LINE_NUMBERq;d' FILE
 ```
 This command will be interpreted by sed as reading the file until `LINE_NUMBER` has been reached, stopping, and then deleting all lines before this.
+
+## Filtering text
+
+
 ## Tabular data manipulation
+Data stored in a tabular format is widely used in many computational disciplines.  A "tabular format" means the data can be visualized as a rectangular table, where each row has the same number of columns, and each column has the same number of rows.  The columns are separated from each other in each row by a consistent, single character delimiter, usually `,` or a tab (represented in most UNIX software with a `\t`), and missing or blank values are usually allowable for incomplete data.  The data for the all the rows in a single column is usually treated as being of the same "type" (i.e. numeric or text), but the data type of each column can and often does differ.  The only exception to this structure is that the first row is often considered a "header" with column names that are normally text strings even if the rest of the column is numeric.  
+
+Many tools have been developed to manipulate tabular data given its widespread use.  Tabular files can in some sense be thought of as a very simple (but rather inefficient) database.  In fact, SQL databases are just very large tables that use special indexing to speed up data retrieval and insertion and are able to handle many parallel queries very rapidly without compromising the integrity of the data.  The database perspective on tabular data is why terminology from databases is sometimes used to describe tabular files.  "Records" in databases correspond to rows, and "fields" correspond to columns.  Databases are an advanced, specialized topic that will not be discussed here - extensive documentation is available for these tools elsewhere.  The focus here will be on simple manipulations of tabular data.
+
+### Extracting columns
+One of the most basic tasks in tabular data manipulation is extraction of specific columns.  The `cut` tool is specifically designed for this:
+```
+cut -f 1 FILE1
+```
+The `-f` argument specifies the column (**f**ield) number to extract.  You can extract multiple adjacent columns using a range:
+```
+cut -f 1-2 FILE1
+```
+and you can also extract multiple columns which are **not** adjacent using `,` to separate the numbers:
+```
+cut -f 1,3 FILE1
+```
+By default, `cut` assumes the delimiter for your data is tabs (`\t`).  You can specify an alternative delimiter with the `-d` argument:
+```
+cut -f 1 -d ',' FILE1
+```
+### Concatenating columns
+The complementary action to extracting columns is to concatenate them from multiple files. The `paste` command is used for this:
+```
+paste FILE1 FILE2
+```
+By default, `paste` concatenates the columns with tabs (`\t`).  You can change this with the `-d` argument:
+```
+paste -d `,` FILE1 FILE2
+```
+### awk
+TODO
