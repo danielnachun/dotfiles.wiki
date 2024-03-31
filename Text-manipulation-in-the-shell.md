@@ -155,8 +155,41 @@ sed 'LINE_NUMBERq;d' FILE
 ```
 This command will be interpreted by sed as reading the file until `LINE_NUMBER` has been reached, stopping, and then deleting all lines before this.
 
-## Filtering text
+## Filtering and extracting text
+Another very common text manipulation task is to filter or extract text from a file or standard input.  Typically you will have a query string similar to using `sed` but instead of modifying the text, the matching lines are simply sent to standard output to be written to a file or passed in a pipe.
 
+### grep
+`grep` is a very powerful tool for extracting lines of text matching a query string from a file or standard input.  `grep` can use regular expressions for the query - see the [Regular Expressions](https://github.com/danielnachun/dotfiles/wiki/Regular-expressions) section of the wiki for more details on this.
+
+The most basic operation to use with `grep` is extract lines matching a string pattern:
+```
+grep 'STRING' FILE1
+```
+`grep` also accepts standard input:
+```
+COMMAND1 | grep 'STRING'
+```
+Search queries with `grep` must be quoted, and should usually use single quotes (`'`) so that the query is not evaluated by the shell before passing it to `grep`.  However if you need to evaluate a shell variable to construct your query, you will need to use double quotes (`"`) to evaluate the variable first:
+```
+grep "${VARIABLE}" FILE1
+```
+You may sometimes find that you want to keep lines which **do not** match a pattern you are searching for.  You can "reverse" your query with `-v`:
+```
+grep -v 'STRING1' FILE
+```
+This will return to you all lines in `FILE` which **do not** contain the query specified in `STRING1`
+
+`grep` is also useful for searching for the presence of a string in files.  If you are filter for a query in a single file as described above and output is blank, this indicates the string is not present.  Sometimes you do not know which files may contain the string you are trying to find.  You can use `-R` argument to do a **r**ecursive search of all the files in the current directory:
+```
+grep -R 'STRING'
+```
+To search a different directory than the current one, add it after the command:
+```
+grep -R 'STRING' DIR
+```
+
+### Alternatives
+The [Text filtering](https://github.com/danielnachun/dotfiles/wiki/Application-Directory#text-filtering) part of the Application Directory in the wiki has other tools with similar functions to `grep`.  One of the most important ones is `ripgrep`, which provides the `rg` command that is a much faster drop-in replacement for `grep`.
 
 ## Tabular data manipulation
 Data stored in a tabular format is widely used in many computational disciplines.  A "tabular format" means the data can be visualized as a rectangular table, where each row has the same number of columns, and each column has the same number of rows.  The columns are separated from each other in each row by a consistent, single character delimiter, usually `,` or a tab (represented in most UNIX software with a `\t`), and missing or blank values are usually allowable for incomplete data.  The data for the all the rows in a single column is usually treated as being of the same "type" (i.e. numeric or text), but the data type of each column can and often does differ.  The only exception to this structure is that the first row is often considered a "header" with column names that are normally text strings even if the rest of the column is numeric.  
