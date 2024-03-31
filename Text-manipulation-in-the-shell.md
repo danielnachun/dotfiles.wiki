@@ -148,3 +148,10 @@ If you want to back up the original file, add a suffix after `-i` that `sed` wil
 sed -i.bak 's/STRING1/STRING2/g' FILE1
 ```
 This will create `FILE1.bak` as a copy of the original before making any changes.  `.bak` is commonly used in examples, but the suffix can be any string that is valid for UNIX file names.
+
+An additional use case for `sed` beyond substitution and deletion is extract specific line numbers from a file.  Although there are other ways of achieving this, using `sed` is one of the simplest and fastest ways to do this.  This approach uses a combination of the `q` and `d` commands:
+```
+sed 'LINE_NUMBERq;d' FILE
+```
+This command will be interpreted by sed as reading the file until `LINE_NUMBER` has been reached, stopping, and then deleting all lines before this.
+## Tabular data manipulation
