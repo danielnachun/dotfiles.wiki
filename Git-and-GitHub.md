@@ -57,10 +57,27 @@ When you want to start making changes to your code, you will often want to make 
 ```
 git checkout -b NEW_BRANCH
 ```
-and to check out an existing branch, use:
+If you do not specify a parent branch to checkout from, `git` will use the default branch for your repository.  You can specify a different branch:
 ```
-git checkout NEW_BRANCH
+git checkout -b NEW_BRANCH PARENT_BRANCH
 ```
+The parent branch can be a remote branch.  Often it is a good practice to checkout new branches from the default branch of the remote repository, in case your local default branch is out of sync with the one in the remote repository.  If your remote is `origin` and your default branch is `main`, you can use:
+```
+git checkout -b NEW_BRANCH origin/main
+```
+To check out an existing branch, use:
+```
+git checkout BRANCH
+```
+You can also check out a branch in a remote repository:
+```
+git checkout REMOTE/BRANCH
+```
+If your remote was called `origin` and the branch was called `branch1`, this would be:
+```
+git checkout origin/branch1
+```
+
 ### Committing changes
 Git records changes you have made as commits.  You must provide a path to the files `git` should check for changes, and message describing the changes:
 ```
@@ -68,3 +85,27 @@ git commit -m "MESSAGE" PATH
 ```
 If you specify a path where no files have changed, you will receive a message indicating there are no changes to commit.  If you have actually made changes, double check that you have specified the correct path and are in the correct directory, especially if you are using a relative path.
 ### Pushing changes
+Once you have committed changes to a branch, you may wish to push it to a remote repository located on GitHub. If you have set up continuous integration with GitHub Actions, you can automatically perform tests or other actions whenever you pushes changes to GitHub.  To push changes use:
+```
+git push -f REMOTE BRANCH
+```
+If your remote was called `origin` and the branch was called `branch1`, this would be:
+```
+git push -f origin branch1
+```
+### Pulling changes
+If you have commit changes to your remote repository and want to sync those commits back to your local repository, you will need to pull the changes from the remote
+```
+git pull --rebase origin
+```
+In this example `--rebase` is used as this can better handle situations in which your local branch has conflicts with the remote branch.  It is also possible to use `--fast-forward`:
+```
+git pull --fast-forward origin
+```
+but this may fail if there are conflicts.
+### Rebasing
+As described above, rebasing is a way of changing the commit at which your branch diverges from its parent.  You can even change the parent branch to a different branch if needed.  This is usually needed if you have merged other changes and want to incorporate these into a branch you have not merged yet.  To rebase interactively use:
+```
+git rebase --interactive PARENT_BRANCH
+```
+FINISH THIS
