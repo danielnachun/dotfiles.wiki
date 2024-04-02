@@ -9,6 +9,7 @@ Git and VCS in general has a very specific terminology used to describe the conc
 
 * Repository - a repository refers to a copy of the source that also includes the metadata git uses to track changes.  This data is stored in the `.git` folder that you will always see in the root of a repository.  
 * Branch - a branch represents a "version" of the code with a specific set of commits that diverges from a parent branch (usually the default branch).  The default branch in `git` is `master`, although many projects now to choose to use the name `main` instead, due to the the association of the word master with slavery.
+* Fork - a new copy of an existing repository, usually from the default branch.
 * Commit - a commit represents a set of changes to the code that has been recorded by `git`.  One commit can record changes for multiple files, and a single file can be changed by many different commits.
 * Remote - a remote is another copy of the same repository accessed over the Internet.  For most uses this will be GitHub or another Git web service (such as GitLab or BitBucket).
 * Push and pull - users can push a set of commits to a remote branch from a local branch, or pull commits from a remote branch to a local branch.
@@ -41,3 +42,29 @@ If you are already in the directory you want to initialize as your repository ro
 ```
 git init .
 ```
+### Adding files
+Git must be explicitly told which files/directory to track for a repository.  This achieved by adding files/directory to the repository:
+```
+git add FILE
+git add DIRECTORY
+```
+Think carefully about what files should actually be added to your repository.  Generally you should only track files that are not generated automatically such as source code or user customized configuration files. Things you should not track include:
+* Build artifacts or temporary files - you can use GitHub Actions to generate build artifacts automatically
+* Large data or media files - these should be stored in dedicated file storage providers
+* Any file that contains passwords or other confidential information
+### Checking out a branch
+When you want to start making changes to your code, you will often want to make a new branch.  This allows you to "switch back" to other versions of the code while making your changes.  This is especially important if you are working on several independent modifications of your code, or if you are making changes you expect might break something and need to have a working version available as well.  To make a new branch use:
+```
+git checkout -b NEW_BRANCH
+```
+and to check out an existing branch, use:
+```
+git checkout NEW_BRANCH
+```
+### Committing changes
+Git records changes you have made as commits.  You must provide a path to the files `git` should check for changes, and message describing the changes:
+```
+git commit -m "MESSAGE" PATH
+```
+If you specify a path where no files have changed, you will receive a message indicating there are no changes to commit.  If you have actually made changes, double check that you have specified the correct path and are in the correct directory, especially if you are using a relative path.
+### Pushing changes
