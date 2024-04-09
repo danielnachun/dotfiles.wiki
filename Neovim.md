@@ -91,6 +91,7 @@ This plugin gives neovim most of the features of RStudio.  The full documentatio
 * `,fe` - send an entire function to the R console so that it will be loaded in the workspace.  Your function must be defined properly and this will fail if there are syntax errors within the function.
 
 Installing R packages with `micromamba`:
+
 This setup is designed to work closely with `micromamba` to manage R libraries.  This is achieved by creating a `micromamba` environment called `r` into which all R packages are installed.  That environment is automatically created by the setup here.  To install additional packages use:
 ```
 micromamba install -n r PACKAGE1 PACKAGE2 ...
