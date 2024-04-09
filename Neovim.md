@@ -90,6 +90,26 @@ This plugin gives neovim most of the features of RStudio.  The full documentatio
 * `,ro` - launch the object browser to view all objects in the workspace - this browser does not show memory usage per object and has more limited previewing capability than the one in RStudio.  *Do not* attempt to preview large objects - it *will* crash!
 * `,fe` - send an entire function to the R console so that it will be loaded in the workspace.  Your function must be defined properly and this will fail if there are syntax errors within the function.
 
+Installing R packages with `micromamba`:
+This setup is designed to work closely with `micromamba` to manage R libraries.  This is achieved by creating a `micromamba` environment called `r` into which all R packages are installed.  That environment is automatically created by the setup here.  To install additional packages use:
+```
+micromamba install -n r PACKAGE1 PACKAGE2 ...
+```
+More than one package can be installed at once, and if some of the packages you specify are dependencies of others in the same list, they will simply be ignored. Similarly, if some of the packages you already specified are already installed, they will simply be skipped.  Package names for R packages in Conda depend on where the package is from.  CRAN packages are provided by conda-forge and start with `r-` (i.e. `r-tidyverse`) while Bioconductor packages are provided by bioconda and start with `bioconductor-`.  Packages from GitHub or other non-standard sources will usually start with `r-` and may be on custom channels or occasionally `bioconda` (they are not usually allowed on conda-forge).  You will need to search on [anaconda.org](https://anaconda.org/dnachun/dashboard) if you are unsure whether your package is in CRAN or Bioconductor.
+
+To remove a package use:
+```
+micromamba remove -n r PACKAGE1
+```
+and to upgrade a package:
+```
+micromamba upgrade -n r PACKAGE1
+```
+You can also upgrade all packages in the environment:
+```
+micromamba upgrade -n r --all
+```
+
 Other things to note when using Nvim-R:
 * Nvim-R saves your workspace into a file within the same folder as the R script you are editing.  This is extremely helpful for keeping different projects separate - so long as you save the R scripts for each project in a different folder (which you should already be doing anyway), their workspaces will be separate.
 * If a saved workspace already exists in the same folder as the script your are editing, it will be loaded automatically when you use `,rf`.  If the saved workspace is very large and takes a long time to load, you may get an error that the server is not ready when you try to send lines with `Space`.  To circumvent this, move down to the R console with `Ctrl+j`, type `q()` to quit the R console, and do not save your workspace.  You can then try to launch the R console again with `,rf` and it should load this time.
