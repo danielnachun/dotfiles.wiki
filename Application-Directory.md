@@ -4,7 +4,7 @@ This configuration installs a large number of useful programs to provide a compl
 In addition the links to the homepage of each tool, there are several ways you can find help for how to use each tool:
 * Most tools have a built-in help that can be displayed by running their built-in help with `TOOL_NAME -h` or `TOOL_NAME --help`.
 * Some tools also have a man page that can be accessed using `man TOOL_NAME`.
-* Some tools also have simplified man pages provided by (tldr.sh)[https://tldr.sh], which can be displayed using `tldr TOOL_NAME`.
+* Some tools also have simplified man pages provided by [tldr.sh](https://tldr.sh), which can be displayed using `tldr TOOL_NAME`.
 
 ### Archive managers
 Tools for compressing and decompressing files in various formats
