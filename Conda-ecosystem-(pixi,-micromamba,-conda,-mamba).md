@@ -74,6 +74,26 @@ this means the package you are trying to install does not have any executables i
 
 The solution to this problem varies depending on your intended use of the package.  If the package is truly just a library-only package, this means you would import it into a language like Python or R, or link to it in a language like C/C++ or Fortran, and you will need to add it to a lockfile or a micromamba environment.  If the package is supposed to provide executables, you may find that these are provided in a similarly named package, as it is common in conda-forge in particular to separate executables and libraries.  If the package was actually built incorrectly as described above, it would need be to rebuilt.
 
+### Adding packages to global environments
+Pixi now supports adding packages to a global environment.  The syntax is as follows:
+```
+pixi global install --environment ENV_NAME PKG1 PKG2 ...
+```
+For example, to install `r-tidyverse` in an existing `r-base` global environment:
+```
+pixi global install --environment r-base r-tidyverse
+```
+or to add `jupyterlab` to an existing `python` global environment:
+```
+pixi global install --environment python jupyterlab
+```
+Please note that due to the lack of support for post-link scripts, a work around is currently needed after installing some Bioconductor packages:
+```
+find ${HOME}/.pixi/envs/r-base/bin -name '*bioconductor-*-post-link.sh' | \
+   xargs -I % bash -c "PREFIX=${HOME}/.pixi/envs/r-base PATH=${HOME}/.pixi/envs/r-base/bin:${PATH} %"
+```
+
+
 ### Lockfiles
 Lockfiles are modern take on environments heavily inspired by Cargo and the Rust ecosystem.  Rather than a globally visible environment like that provided by Conda-based package managers, pixi lockfiles are intended to be placed in the root directory of a source tree where the environment is relevant, although it still possible to access the environment while outside of this source tree.
 
@@ -115,9 +135,8 @@ TODO: add more troubleshooting for lock files
 ## Micromamba
 
 Micromamba is the latest in the line of traditional Conda package managers and provides many advantages over `conda` and `mamba`.  However, the approach taken by `pixi` of separating global individual packages from folder-specific environments is significantly easier to use and should be preferred whenever possible.  There are still a few niche use cases for micromamba:
-* Global environments that can be easily accessed from anywhere - currently the only use case supported by this repository is for a single R environment for all R packages.  This is only possible because of very strict policies by CRAN and Bioconductor that require all of their packages not to have dependency conflicts.
-* Installing packages that reply on post-link scripts to function - the lack of support for post-link scripts in `pixi` will hopefully be addressed in the future, negating this limitation
-* Installing packages where you need to override virtual packages - this issue has been raised on [GitHub](https://github.com/prefix-dev/pixi/issues/480) and will hopefully be fixed soon for pixi
+* A globally accessible environment for interactive work that needs a version of Python older than the latest stable version - some Python libraries do not support the latest stable version of Python and thus cannot be used by the global Python environment.  This is not a concern for R, as strict management in CRAN and Bioconductor requires that all packages support the latest stable versions of R.  This may also apply to other languages like Perl, Ruby and Lua but these are not widely used for interactive data analyses.  When possible, consider updating the library to work with the newest version of Python instead of using an environment like this.
+* A globally accessible environment for an older version of a CLI tool than the latest stable version - on occasion you may need an older version of a tool.  When possible, try to update your setup to use the latest version of the tool instead of depending on an older version.
 
 ### Managing environments
 
@@ -154,3 +173,4 @@ You should also clean the package cache after removing the environment to remove
 ```
 micromamba clean -ay
 ```
+
