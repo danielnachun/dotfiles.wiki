@@ -173,4 +173,8 @@ You should also clean the package cache after removing the environment to remove
 ```
 micromamba clean -ay
 ```
-
+To install a micromamba environment in a different folder than `${HOME}/micromamba`, specify `--root-prefix` and `--prefix`:
+```
+micromamba create --root-prefix=SOME_FOLDER/micromamba --prefix=SOME_FOLDER/micromamba/envs/ENV_NAME PKG1 PKG2 ...
+```
+All other micromamba commands can be used in the same way, so long as the `--root-prefix` and `--prefix` commands are both provided.  Note that `--root-prefix` is needed so that the package cache is not stored in `${HOME}/micromamba`.
