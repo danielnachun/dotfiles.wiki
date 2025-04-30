@@ -55,7 +55,7 @@ pixi global update PACKAGE
 
 By default, pixi will install global package environments to `$HOME/.pixi/envs` and the wrapper scripts to `$HOME/.pixi/bin` and uses `$XDG_CACHE_DIR/rattler` for the package cache.  `$XDG_CACHE_DIR` resolves to `$HOME/.cache` on Linux and `$HOME/Library/Caches` on macOS by default.  If you are operating in an environment such as an HPC cluster where home folder has limited space, you can install global packages in a different folder and also use a different cache by defining the `PIXI_HOME` and `RATTLER_CACHE_DIR` folders like so:
 ```
-PIXI_HOME=SOME_FOLDER RATTER_CACHE_DIR=SOME_OTHER_FOLDER pixi global install PACKAGE_NAME
+PIXI_HOME=SOME_FOLDER RATTLER_CACHE_DIR=SOME_OTHER_FOLDER pixi global install PACKAGE_NAME
 ```
 If you receive an error a package could not be found:
 ```
